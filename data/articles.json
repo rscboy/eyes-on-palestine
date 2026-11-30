@@ -1,5 +1,133 @@
 [
   {
+    "date": "2026-11-16",
+    "title": "Israel orders detention without charge for journalist who exposed prison abuse",
+    "summary": "Samer Khuwaira was rearrested three weeks after telling Haaretz about starvation and medical neglect during his previous nine months in Israeli custody",
+    "link": "https://www.haaretz.com/israel-news/israel-crime/2026-11-25/ty-article/.premium/israel-orders-detention-without-charge-for-journalist-who-exposed-prison-abuse/000001a2-11cc-d6a5-adbf-17cf7c190000?taid=6b06df5fb40adf0001a77681&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter",
+    "imageUrl": "https://img.haarets.co.il/bs/000001a2-11cc-d6a5-adbf-17cf7c190000/ab/fc/45d53d8b4a3d96404d58a1acd4df/447030.jpg?precrop=1601,931,x0,y447&width=1200&height=630&cmsprod",
+    "category": "Genocide",
+    "categories": [
+      "Genocide",
+      "Media Freedom"
+    ],
+    "categoryColor": "#98D8C8",
+    "source": "Haaretz",
+    "author": "Unknown author",
+    "authors": [
+      "Unknown author"
+    ],
+    "documentType": "Article"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Israeli army used 'trembling' 16-year-old boy as human shield in Gaza, soldier testimonies reveal",
+    "summary": "",
+    "link": "https://www.middleeasteye.net/news/israeli-soldiers-describe-widespread-use-palestinians-human-shields-gaza",
+    "imageUrl": "https://yt3.googleusercontent.com/ytc/AIdro_lRzIchs74TuzdT7g_vmgeoD_KFN5kmLk_I3GlVmBl8Z_g=s900-c-k-c0x00ffffff-no-rj",
+    "category": "Genocide",
+    "categories": [
+      "Genocide"
+    ],
+    "categoryColor": "#98D8C8",
+    "source": "Middle East Eye",
+    "author": "Unknown author",
+    "authors": [
+      "Unknown author"
+    ],
+    "documentType": "Article"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Death toll from Israeli war of genocide in Gaza rises to 74,795",
+    "summary": "",
+    "link": "https://sana.sy/en/international/2363199/",
+    "imageUrl": "https://placeholder.com/image.jpg",
+    "category": "Genocide",
+    "categories": [
+      "Genocide"
+    ],
+    "categoryColor": "#98D8C8",
+    "source": "Syrian Arab News Agency",
+    "author": "Unknown author",
+    "authors": [
+      "Unknown author"
+    ],
+    "documentType": "Article"
+  },
+  {
+    "date": "2026-11-09",
+    "title": "Four killed in Gaza after embankment collapses onto tents, health ministry says",
+    "summary": "Three children are among those killed in the incident that came a day after heavy rain reportedly flooded tens of thousands of tents across Gaza.",
+    "link": "https://www.bbc.com/news/articles/cqd090ee8px5o",
+    "imageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/84c7/live/fc845070-dc20-11f1-a701-fddedf244c16.jpg",
+    "category": "Genocide",
+    "categories": [
+      "Genocide"
+    ],
+    "categoryColor": "#98D8C8",
+    "source": "BBC",
+    "author": "David Gritten",
+    "authors": [
+      "David Gritten"
+    ],
+    "documentType": "Article"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "We traded expired insulin pens': Gaza parents take desperate steps to save diabetic children",
+    "summary": "Expired insulin can cause sharp spikes in blood sugar levels, risking diabetic ketoacidosis in children and hyperglycemia in adults",
+    "link": "https://www.middleeasteye.net/news/we-traded-expired-insulin-pens-parents-gaza-desperate-steps-save-diabetic-children",
+    "imageUrl": "https://www.middleeasteye.net/sites/default/files/images-story/gaza-children-deir-balah-2026-11-09-reuters.jpg",
+    "category": "Genocide",
+    "categories": [
+      "Genocide",
+      "Children"
+    ],
+    "categoryColor": "#98D8C8",
+    "source": "Middle East Eye",
+    "author": "Unknown author",
+    "authors": [
+      "Unknown author"
+    ],
+    "documentType": "Article"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Israeli Report on Soldiers Using Palestinians as Human Shields Ignites National Backlash",
+    "summary": "",
+    "link": "https://www.wsj.com/world/middle-east/israeli-report-on-soldiers-using-palestinians-as-human-shields-ignites-national-backlash-6a89f6ca",
+    "imageUrl": "https://placeholder.com/image.jpg",
+    "category": "Genocide",
+    "categories": [
+      "Genocide"
+    ],
+    "categoryColor": "#98D8C8",
+    "source": "The Wall Street Journal",
+    "author": "Unknown author",
+    "authors": [
+      "Unknown author"
+    ],
+    "documentType": "Article"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Israeli army used 'trembling' 16-year-old boy as human shield in Gaza, soldier testimonies reveal",
+    "summary": "",
+    "link": "https://www.middleeasteye.net/live-blog/live-blog-update/three-palestinians-killed-israeli-attacks-gaza-including-mother-and",
+    "imageUrl": "https://yt3.googleusercontent.com/ytc/AIdro_lRzIchs74TuzdT7g_vmgeoD_KFN5kmLk_I3GlVmBl8Z_g=s900-c-k-c0x00ffffff-no-rj",
+    "category": "Genocide",
+    "categories": [
+      "Genocide"
+    ],
+    "categoryColor": "#98D8C8",
+    "source": "Middle East Eye",
+    "author": "Unknown author",
+    "authors": [
+      "Unknown author"
+    ],
+    "documentType": "Article"
+  },
+  {
     "date": "2026-11-12",
     "title": "Gaza's aid trucks nearing collapse as Israel bars entry of spare parts",
     "summary": "Gaza's truck drivers warn that shortages of spare parts, tires and engine oil could cripple aid distribution as winter sets in. Israel refuses to allow the entry of supplies and equipment for fear it would be used by Hamas",
