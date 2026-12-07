@@ -1,5 +1,60 @@
 [
   {
+    "date": "2026-11-30",
+    "title": "Israel's leaders vowed to wipe out Gaza. AI made it possible",
+    "summary": "",
+    "link": "https://www.972mag.com/artificial-intelligence-israel-gaza-genocide/",
+    "imageUrl": "https://placeholder.com/image.jpg",
+    "category": "Genocide",
+    "categories": [
+      "Genocide"
+    ],
+    "categoryColor": "#98D8C8",
+    "source": "#ERROR!",
+    "author": "Unknown author",
+    "authors": [
+      "Unknown author"
+    ],
+    "documentType": "Article"
+  },
+  {
+    "date": "2026-12-06",
+    "title": "Israeli strike on Gaza kills children and three Hamas figures",
+    "summary": "A 17-year-old and a six-year-old child were among the victims of the Israeli strike on a residential area on Sunday morning, despite a truce in place.",
+    "link": "https://www.newarab.com/news/israeli-strike-gaza-kills-children-and-three-hamas-figures",
+    "imageUrl": "https://www.newarab.com/sites/default/files/styles/new_arab_overlay_medium_16_9/public/2306939474.jpeg?itok=bclupf-p",
+    "category": "Genocide",
+    "categories": [
+      "Genocide",
+      "Children"
+    ],
+    "categoryColor": "#98D8C8",
+    "source": "The New Arab",
+    "author": "Nadda O.",
+    "authors": [
+      "Nadda O."
+    ],
+    "documentType": "Article"
+  },
+  {
+    "date": "2026-12-07",
+    "title": "Israeli air strike in Gaza kills at least two Palestinians",
+    "summary": "",
+    "link": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians",
+    "imageUrl": "https://d10bt0812qicot.cloudfront.net/img/2a/df897cb5e34467bba62c7c6f85723d/640x360.png",
+    "category": "Genocide",
+    "categories": [
+      "Genocide"
+    ],
+    "categoryColor": "#98D8C8",
+    "source": "Al Jazeera",
+    "author": "Unknown author",
+    "authors": [
+      "Unknown author"
+    ],
+    "documentType": "Article"
+  },
+  {
     "date": "2026-11-16",
     "title": "Israel orders detention without charge for journalist who exposed prison abuse",
     "summary": "Samer Khuwaira was rearrested three weeks after telling Haaretz about starvation and medical neglect during his previous nine months in Israeli custody",
