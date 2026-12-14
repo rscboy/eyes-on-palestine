@@ -5,24 +5,25 @@
   const isAdmin = /\/admin(?:\.html)?$/i.test(window.location.pathname);
   if (isAdmin) return;
 
-  const home = "https://echoesofgaza.org";
   const isTimeline = /\/timeline(?:\.html)?$/i.test(window.location.pathname);
   const isArchiveWorkspace = document.body?.dataset.archiveWorkspace === "timeline";
   const isVoices = /\/blog(?:\/|\.html|$)/i.test(window.location.pathname);
+  const brand = `<a href="/" class="site-shell-logo"><img src="/assets/favicon.png" alt="" width="48" height="48">Echoes of Gaza</a>`;
   const navHtml = `
     <header class="site-shell-header" data-site-shell="header">
       <div class="site-shell-inner">
-        <a href="${home}" class="site-shell-logo">Echoes of Gaza</a>
+        ${brand}
         <nav class="site-shell-nav" aria-label="Main navigation">
           <span class="site-shell-menu-wrap">
             <button class="site-shell-menu-button" type="button">Archive</button>
             <span class="site-shell-menu">
               <span class="site-shell-menu-panel">
-                <a href="${home}/#articles">Articles</a>
+                <a href="/#articles">Articles</a>
+                <a href="/primary">Primary sources</a>
                 <a href="/timeline.html">Archive timeline</a>
-                <a href="${home}/#books">Books</a>
-                <a href="${home}/#videos">Interviews</a>
-                <a href="${home}/#films">Documentaries</a>
+                <a href="/#books">Books</a>
+                <a href="/#videos">Interviews</a>
+                <a href="/#films">Documentaries</a>
               </span>
             </span>
           </span>
@@ -30,30 +31,30 @@
             <button class="site-shell-menu-button" type="button">Tools</button>
             <span class="site-shell-menu">
               <span class="site-shell-menu-panel">
-                <a href="${home}/#narrative-test-section">Narratives</a>
-                <a href="${home}/#casualty-graph">Casualty timeline</a>
-                <a href="${home}/#bias-tool-controls">Racial Bias Tool</a>
+                <a href="/#narrative-test-section">Narratives</a>
+                <a href="/#casualty-graph">Casualty timeline</a>
+                <a href="/#bias-tool-controls">Racial Bias Tool</a>
               </span>
             </span>
           </span>
           <a href="/timeline.html"${isTimeline ? ' class="is-current" aria-current="page"' : ""}>Timeline</a>
-          <a href="${home}/blog"${isVoices ? ' class="is-current"' : ""} ${isVoices ? 'aria-current="page"' : ""}>Voices</a>
-          <a href="${home}/#victims">Victims</a>
+          <a href="/blog"${isVoices ? ' class="is-current"' : ""} ${isVoices ? 'aria-current="page"' : ""}>Voices</a>
+          <a href="/#victims">Victims</a>
           <span class="site-shell-menu-wrap">
             <button class="site-shell-menu-button" type="button">Resources</button>
             <span class="site-shell-menu">
               <span class="site-shell-menu-panel">
-                <a href="${home}/#geolocation">Maps & Geolocation</a>
-                <a href="${home}/#quotes">Quotes & Resources</a>
-                <a href="${home}/events">Events</a>
-                <a href="${home}/toolkit">Toolkit</a>
-                <a href="${home}/podcast">Podcast</a>
-                <a href="${home}/about">About</a>
-                <a href="${home}/about#faq">FAQ</a>
+                <a href="/#geolocation">Maps & Geolocation</a>
+                <a href="/#quotes">Quotes & Resources</a>
+                <a href="/events">Events</a>
+                <a href="/toolkit">Toolkit</a>
+                <a href="/podcast">Podcast</a>
+                <a href="/about">About</a>
+                <a href="/about#faq">FAQ</a>
               </span>
             </span>
           </span>
-          <a href="${home}/collab" class="site-shell-submit">Submit Evidence</a>
+          <a href="/collab" class="site-shell-submit">Submit evidence</a>
         </nav>
         <button class="site-shell-mobile-button" type="button" aria-label="Open menu" aria-expanded="false">
           <span class="site-shell-mobile-button-text">Menu</span>
@@ -63,23 +64,24 @@
     </header>
     <div class="site-shell-mobile" data-site-shell="mobile" role="dialog" aria-modal="true" aria-label="Site navigation" aria-hidden="true" inert>
       <div class="site-shell-mobile-top">
-        <a href="${home}" class="site-shell-logo">Echoes of Gaza</a>
+        ${brand}
         <button class="site-shell-mobile-close" type="button" aria-label="Close menu"><span></span><span></span></button>
       </div>
       <nav class="site-shell-mobile-links" aria-label="Mobile navigation">
-        <a href="${home}/#articles">Archive</a>
-        <a href="${home}/blog"${isVoices ? ' class="is-current"' : ""} ${isVoices ? 'aria-current="page"' : ""}>Voices</a>
+        <a href="/#articles">Archive</a>
+        <a href="/primary">Primary sources</a>
+        <a href="/blog"${isVoices ? ' class="is-current"' : ""} ${isVoices ? 'aria-current="page"' : ""}>Voices</a>
         <a href="/timeline.html"${isTimeline ? ' class="is-current" aria-current="page"' : ""}>Archive timeline</a>
-        <a href="${home}/#casualty-graph">Casualty timeline</a>
-        <a href="${home}/#bias-tool-controls">Racial Bias Tool</a>
-        <a href="${home}/#victims">Victims</a>
-        <a href="${home}/#geolocation">Maps</a>
-        <a href="${home}/events">Events</a>
-        <a href="${home}/toolkit">Toolkit</a>
-        <a href="${home}/podcast">Podcast</a>
-        <a href="${home}/about">About</a>
+        <a href="/#casualty-graph">Casualty timeline</a>
+        <a href="/#bias-tool-controls">Racial Bias Tool</a>
+        <a href="/#victims">Victims</a>
+        <a href="/#geolocation">Maps</a>
+        <a href="/events">Events</a>
+        <a href="/toolkit">Toolkit</a>
+        <a href="/podcast">Podcast</a>
+        <a href="/about">About</a>
         <span class="site-shell-mobile-divider" aria-hidden="true"></span>
-        <a href="${home}/collab" class="site-shell-submit">Submit Evidence</a>
+        <a href="/collab" class="site-shell-submit">Submit evidence</a>
       </nav>
     </div>`;
 
@@ -88,7 +90,7 @@
       <div class="site-shell-footer-inner">
         <div class="site-shell-footer-main">
           <div class="site-shell-footer-brand">
-            <a href="${home}" class="site-shell-logo">Echoes of Gaza</a>
+            ${brand}
             <p>Preserving truth, resisting erasure.</p>
             <div class="site-shell-social" aria-label="Echoes of Gaza social media">
               <a href="https://www.instagram.com/echoesofgaza" target="_blank" rel="noopener noreferrer" aria-label="Echoes of Gaza on Instagram">
@@ -120,18 +122,18 @@
             <div>
               <h4>Archive</h4>
               <ul>
-                <li><a href="${home}/#articles">Articles</a></li>
+                <li><a href="/#articles">Articles</a></li>
                 <li><a href="/timeline.html">Archive timeline</a></li>
-                <li><a href="${home}/#victims">Martyrs</a></li>
-                <li><a href="${home}/primary">Primary Sources</a></li>
+                <li><a href="/#victims">Victims</a></li>
+                <li><a href="/primary">Primary sources</a></li>
               </ul>
             </div>
             <div>
               <h4>Resources</h4>
               <ul>
-                <li><a href="${home}/#quotes">Quotes</a></li>
-                <li><a href="${home}/#geolocation">Maps & Geolocation</a></li>
-                <li><a href="${home}/about">About & FAQ</a></li>
+                <li><a href="/#quotes">Quotes</a></li>
+                <li><a href="/#geolocation">Maps & Geolocation</a></li>
+                <li><a href="/about">About & FAQ</a></li>
                 <li><a href="https://data.techforpalestine.org/api/v2/killed-in-gaza.min.json" target="_blank" rel="noopener noreferrer">Raw Data</a></li>
               </ul>
             </div>
@@ -145,17 +147,18 @@
             <div class="site-shell-footer-mobile-only">
               <h4>More of the Archive</h4>
               <ul>
-                <li><a href="${home}/#books">Books</a></li>
-                <li><a href="${home}/#videos">Interviews</a></li>
-                <li><a href="${home}/#films">Documentaries</a></li>
-                <li><a href="${home}/#narrative-test-section">Narratives</a></li>
+                <li><a href="/#books">Books</a></li>
+                <li><a href="/#videos">Interviews</a></li>
+                <li><a href="/#films">Documentaries</a></li>
+                <li><a href="/#narrative-test-section">Narratives</a></li>
               </ul>
             </div>
           </div>
         </div>
         <div class="site-shell-footer-bottom">
           <p>© 2026 Echoes of Gaza. <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-NC-SA 4.0</a>.</p>
-          <a href="${home}/admin.html">Admin Portal</a>
+          <a href="/privacy">Privacy</a>
+          <a href="/admin.html">Admin Portal</a>
         </div>
       </div>
     </footer>`;
@@ -281,176 +284,6 @@
     });
   }
 
-  function setupStoryWelcome() {
-    if (document.body.dataset.storyWelcome === "off") return;
-    const sessionKey = "echoes_story_welcome_seen";
-    const lastStoryKey = "echoes_story_welcome_last";
-
-    try {
-      if (window.sessionStorage.getItem(sessionKey)) return;
-    } catch (error) {
-      // Storage can be unavailable in strict privacy modes. The story can still
-      // be shown and dismissed normally for the current page.
-    }
-
-    const storyIdentity = (article) => article.link || `${article.date || ""}:${article.title || ""}`;
-    const articleTopics = (article) => {
-      const topics = Array.isArray(article.categories) && article.categories.length
-        ? article.categories
-        : [article.category];
-      return topics.filter(Boolean);
-    };
-
-    const whyItMatters = (article) => {
-      const context = `${articleTopics(article).join(" ")} ${article.title || ""}`.toLowerCase();
-      if (/child|school|education/.test(context)) {
-        return "This record keeps Palestinian children’s lives, rights, and futures visible beyond the scale of the statistics.";
-      }
-      if (/health|medical|hospital/.test(context)) {
-        return "This record helps show how harm to health care changes survival far beyond a single event.";
-      }
-      if (/famine|hunger|starvation|aid|humanitarian/.test(context)) {
-        return "Understanding access to food, water, and aid is essential to seeing how daily survival is being shaped in Gaza.";
-      }
-      if (/displacement|settler|west bank|cleansing/.test(context)) {
-        return "Following displacement and loss of place helps explain what families face now and what return and recovery require.";
-      }
-      if (/media|press|journalist/.test(context)) {
-        return "Preserving this reporting protects the public record and helps Palestinian experiences remain visible.";
-      }
-      if (/legal|accountability|genocide|war crime|human rights/.test(context)) {
-        return "Understanding how this event is documented matters for public memory, historical truth, and accountability.";
-      }
-      return "Reading this event in context connects one record to the wider Palestinian experience and helps preserve it against erasure.";
-    };
-
-    const formatStoryDate = (value) => {
-      if (!value) return "Archive record";
-      const date = new Date(`${value}T12:00:00`);
-      if (Number.isNaN(date.getTime())) return value;
-      return date.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
-    };
-
-    const createElement = (tag, className, textContent) => {
-      const element = document.createElement(tag);
-      if (className) element.className = className;
-      if (textContent) element.textContent = textContent;
-      return element;
-    };
-
-    const closeStory = (card) => {
-      if (!card || card.classList.contains("is-closing")) return;
-      card.classList.add("is-closing");
-      window.setTimeout(() => card.remove(), 220);
-    };
-
-    const renderStory = (article) => {
-      const card = createElement("aside", "story-welcome");
-      card.setAttribute("role", "dialog");
-      card.setAttribute("aria-modal", "false");
-      card.setAttribute("aria-labelledby", "story-welcome-title");
-      card.setAttribute("aria-describedby", "story-welcome-summary story-welcome-importance");
-
-      const headingRow = createElement("div", "story-welcome-heading-row");
-      const eyebrow = createElement("p", "story-welcome-eyebrow", "A story from the archive");
-      const closeButton = createElement("button", "story-welcome-close");
-      closeButton.type = "button";
-      closeButton.setAttribute("aria-label", "Close story");
-      closeButton.innerHTML = '<span aria-hidden="true"></span><span aria-hidden="true"></span>';
-      headingRow.append(eyebrow, closeButton);
-
-      const meta = createElement("p", "story-welcome-meta");
-      const topics = articleTopics(article);
-      meta.textContent = [topics[0], formatStoryDate(article.date)].filter(Boolean).join(" · ");
-
-      const title = createElement("h2", "story-welcome-title", article.title);
-      title.id = "story-welcome-title";
-
-      const happenedLabel = createElement("p", "story-welcome-label", "What happened");
-      const summary = createElement("p", "story-welcome-summary", article.summary);
-      summary.id = "story-welcome-summary";
-
-      const importance = createElement("div", "story-welcome-importance");
-      importance.id = "story-welcome-importance";
-      importance.append(
-        createElement("p", "story-welcome-label", "Why understanding this matters"),
-        createElement("p", "story-welcome-importance-copy", whyItMatters(article))
-      );
-
-      const actions = createElement("div", "story-welcome-actions");
-      const readLink = createElement("a", "story-welcome-read", "Read the full story");
-      readLink.href = article.link;
-      readLink.target = "_blank";
-      readLink.rel = "noopener noreferrer";
-      const dismissButton = createElement("button", "story-welcome-dismiss", "Not now");
-      dismissButton.type = "button";
-      actions.append(readLink, dismissButton);
-
-      const source = createElement("p", "story-welcome-source");
-      source.textContent = `Source: ${article.source || "Archive record"}`;
-
-      card.append(headingRow, meta, title, happenedLabel, summary, importance, actions, source);
-      // The homepage's phone layout reserves an inline slot for this story.
-      // Move the same card on resize so desktop keeps its existing behavior.
-      const mobile = window.matchMedia("(max-width: 640px)");
-      const placeStory = () => {
-        const slot = document.getElementById("mobile-featured-story");
-        const inline = mobile.matches && slot;
-        (inline ? slot : document.body).appendChild(card);
-        card.setAttribute("role", inline ? "complementary" : "dialog");
-        if (inline) card.removeAttribute("aria-modal");
-        else card.setAttribute("aria-modal", "false");
-      };
-      placeStory();
-      const onViewportChange = () => {
-        if (card.isConnected) placeStory();
-        else mobile.removeEventListener("change", onViewportChange);
-      };
-      mobile.addEventListener("change", onViewportChange);
-
-      closeButton.addEventListener("click", () => closeStory(card));
-      dismissButton.addEventListener("click", () => closeStory(card));
-      readLink.addEventListener("click", () => closeStory(card));
-      document.addEventListener("keydown", (event) => {
-        if (event.key === "Escape" && card.isConnected) closeStory(card);
-      });
-
-      requestAnimationFrame(() => requestAnimationFrame(() => card.classList.add("is-visible")));
-    };
-
-    window.setTimeout(async () => {
-      try {
-        const articles = await (window.eogArticleCatalogReady || fetch("/data/articles.json").then(response => response.ok ? response.json() : []));
-        if (!Array.isArray(articles)) return;
-
-        let lastStory = "";
-        try {
-          lastStory = window.localStorage.getItem(lastStoryKey) || "";
-        } catch (error) {}
-
-        const eligible = articles.filter((article) =>
-          article &&
-          article.title &&
-          article.link &&
-          typeof article.summary === "string" &&
-          article.summary.trim().length >= 80 &&
-          storyIdentity(article) !== lastStory
-        );
-        if (!eligible.length) return;
-
-        const article = eligible[Math.floor(Math.random() * eligible.length)];
-        try {
-          window.sessionStorage.setItem(sessionKey, "true");
-          window.localStorage.setItem(lastStoryKey, storyIdentity(article));
-        } catch (error) {}
-        renderStory(article);
-      } catch (error) {
-        // The welcome should never block the archive if the article feed is
-        // temporarily unavailable.
-      }
-    }, 1200);
-  }
-
   document.addEventListener("DOMContentLoaded", () => {
     const hadExistingGlobalHeader = removeExistingShell();
     const skip = document.querySelector(".tw-skip");
@@ -464,7 +297,6 @@
     } else {
       setupLanguageButtons();
       setupTranslateWhenNeeded();
-      setupStoryWelcome();
     }
   });
 })();

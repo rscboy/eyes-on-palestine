@@ -6,13 +6,13 @@
     <title>The Unsaid Divide: Zionism & Anti-Zionism</title>
     <meta name="description" content="A space for honest self-interrogation regarding Zionism, safety, and identity.">
     <link rel="canonical" href="https://echoesofgaza.org/zionism_divide">
-    <link rel="icon" href="/assets/favicon.png?v=20260803" type="image/png">
+
 <meta name="robots" content="index, follow">
 
       <!-- Social Preview / Open Graph Tags -->
     <meta property="og:site_name" content="The Unsaid Divide: Zionism & Anti-Zionism">
     <meta property="og:title" content="The Unsaid Divide: Zionism & Anti-Zionism">
-    <meta property="og:description" content="Breaking down contemporary Zionism and the deliberate conflation with antisemitism. We deconstruct both anti-Zionism and Zionism to help make it clear where we see the difference.">
+    <meta property="og:description" content="This essay examines the distinction between opposition to Zionism and antisemitism.">
     <meta property="og:image" content="https://i.postimg.cc/vTRhKXkS/Eo-G-Divide-Social-Media-Thumbail.png">
     <meta property="og:url" content="https://echoesofgaza.org/zionism_divide">
     <meta property="og:type" content="website">
@@ -20,7 +20,7 @@
     <!-- Twitter Card Tags -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="The Unsaid Divide: Zionism & Anti-Zionism">
-    <meta name="twitter:description" content="Breaking down contemporary Zionism and the deliberate conflation with antisemitism. We deconstruct both anti-Zionism and Zionism to help make it clear where we see the difference.">
+    <meta name="twitter:description" content="This essay examines the distinction between opposition to Zionism and antisemitism.">
     <meta name="twitter:image" content="https://i.postimg.cc/vTRhKXkS/Eo-G-Divide-Social-Media-Thumbail.png">
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -223,8 +223,10 @@
     </script>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="./assets/site-shell.css?v=story-1">
+<link rel="icon" href="/assets/favicon.png">
+  <link rel="stylesheet" href="/assets/site-brand.css">
 </head>
-<body class="antialiased pb-20">
+<body data-page="zionism_divide" class="antialiased pb-20">
 
     <!-- WRAPPER for Navigation Logic -->
     <div x-data="{ mobileOpen: false }">
@@ -233,7 +235,7 @@
         <nav>
             <div>
                 <div class="nav-logo">The Unsaid Divide</div>
-                <a href="https://echoesofgaza.org" target="_blank" class="nav-sub">An Echoes of Gaza Project</a>
+                <a href="/" target="_blank" class="nav-sub">An Echoes of Gaza Project</a>
             </div>
             
             <!-- Desktop Links -->
@@ -247,8 +249,8 @@
             </div>
             
             <!-- Mobile Menu Toggle -->
-            <button class="mobile-menu-icon pointer-events-auto" @click="mobileOpen = !mobileOpen" style="opacity: 0.8;">
-                <!-- Hamburger -->
+            <button class="mobile-menu-icon pointer-events-auto" @click="mobileOpen = !mobileOpen" style="display:flex;align-items:center;gap:8px">
+                Essay sections
                 <svg x-show="!mobileOpen" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
                 <!-- Close X -->
                 <svg x-show="mobileOpen" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" x-cloak><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
@@ -283,14 +285,10 @@
     <!-- HERO -->
     <section class="flex flex-col justify-center items-center text-center" style="min-height: 90vh;">
         <div class="container max-w-md">
-            <span class="uppercase text-small" style="display:block; margin-bottom:2rem;">A plain-spoken explanation</span>
-            <h1 class="hero-title animate-fade-up">
-                States, Power,<br>
-                <span style="font-weight: 300; color: var(--text-muted); font-style: italic;">& Ideology.</span>
-            </h1>
+
+            <h1>Zionism and<br>anti-Zionism</h1>
             <p style="font-size: 1.1rem; color: var(--text-muted);" class="animate-fade-up">
-                Breaking down contemporary Zionism and the deliberate conflation with antisemitism. 
-                We deconstruct both anti-Zionism and Zionism to help make it clear where we see the difference.
+                This essay examines the distinction between opposition to Zionism and antisemitism.
             </p>
         </div>
         <div style="position: absolute; bottom: 2rem; animation: bounce 2s infinite;">
@@ -757,7 +755,7 @@
                 <div style="opacity: 0.7;">
                     &copy; 2025 The Unsaid Divide.
                 </div>
-                <a href="https://echoesofgaza.org" target="_blank" style="text-transform: uppercase; letter-spacing: 0.1em; font-weight: bold; opacity: 0.9;">
+                <a href="/" target="_blank" style="text-transform: uppercase; letter-spacing: 0.1em; font-weight: bold; opacity: 0.9;">
                     An Echoes of Gaza Project
                 </a>
             </div>
@@ -768,6 +766,6 @@
     <script>
         lucide.createIcons();
     </script>
-    <script src="./assets/site-shell.js?v=story-1" defer></script>
+    <script src="./assets/site-shell.js?v=brand-1" defer></script>
 </body>
 </html>

@@ -1,0 +1,69 @@
+/* Print, slides and staff tools keep their own navigation and reading surfaces. */
+
+body>header h1,body>nav h1,#root nav h1,.topbar .brand,.topbar .brand-copy {
+  font: normal 23px/1.1 Georgia,serif !important;
+  text-transform: none !important;
+  letter-spacing: -.035em !important;
+}
+
+.brand-copy small,body>nav h1+p,#root nav h1+p {
+  font: 13px/1.4 Arial,sans-serif !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+.brand-copy small {
+  display: block;
+}
+
+[data-layout=social_dashboard] .eyebrow {
+  font: 14px Arial !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+}
+
+[data-layout=presentations] .eyebrow {
+  display: none;
+}
+
+[data-layout=presentations] .topbar .brand {
+  display: flex;
+  align-items: center;
+}
+
+[data-layout=brochure] .logo,body[data-layout$=calendar]>nav img {
+  filter: invert(1);
+  mix-blend-mode: multiply;
+}
+
+body[data-layout$=calendar]>nav .space-x-4>div {
+  margin-left: 0 !important;
+}
+
+#root [class*=rounded] {
+  border-radius: 3px !important;
+  box-shadow: none !important;
+}
+
+#root .uppercase {
+  letter-spacing: 0;
+  text-transform: none;
+  font: 14px Arial,sans-serif;
+}
+
+#root nav button {
+  background: #942436;
+}
+
+#root article h3 {
+  font: 23px/1.18 Georgia;
+}
+
+#root article p {
+  font: 15px/1.5 Arial;
+  color: #ccc;
+}
+
+#root .text-slate-600,#root .text-slate-500 {
+  color: #afaead;
+}

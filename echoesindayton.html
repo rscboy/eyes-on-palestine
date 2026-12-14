@@ -22,8 +22,10 @@
         .font-sans { font-family: 'Inter', sans-serif; }
     </style>
     <link rel="stylesheet" href="./assets/site-shell.css?v=story-1">
+<link rel="icon" href="/assets/favicon.png">
+  <link rel="stylesheet" href="/assets/site-brand.css">
 </head>
-<body class="min-h-screen bg-[#0B0B0B] text-[#EDEDED] selection:bg-[#8C0D0D] selection:text-[#EDEDED]">
+<body data-page="echoesindayton" class="min-h-screen bg-[#0B0B0B] text-[#EDEDED] selection:bg-[#8C0D0D] selection:text-[#EDEDED]">
 
     <!-- Navigation -->
     <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 border-b bg-transparent border-transparent py-6">
@@ -33,7 +35,7 @@
                     Echoes in Dayton
                 </div>
                 <a 
-                    href="https://echoesofgaza.org" 
+                    href="/"
                     target="_blank" 
                     rel="noopener noreferrer"
                     class="text-[10px] font-sans uppercase tracking-widest text-[#7A7A7A] hover:text-[#8C0D0D] transition-colors mt-1"
@@ -50,12 +52,12 @@
             </div>
 
             <button id="menu-toggle" class="md:hidden text-[#EDEDED]">
-                <i data-lucide="menu"></i>
+                Study sections ↓
             </button>
         </div>
 
         <!-- Mobile Nav -->
-        <div id="mobile-menu" class="absolute top-full left-0 w-full bg-[#0B0B0B] border-b border-[#1A1A1A] py-8 px-6 hidden flex-col space-y-6 md:hidden">
+        <div id="dayton-menu" class="absolute top-full left-0 w-full bg-[#0B0B0B] border-b border-[#1A1A1A] py-8 px-6 hidden flex-col space-y-6 md:hidden">
             <a href="#archive" class="mobile-link text-sm font-sans uppercase tracking-widest text-[#7A7A7A] hover:text-[#EDEDED] transition-colors duration-200">The Archive</a>
             <a href="#testimonies" class="mobile-link text-sm font-sans uppercase tracking-widest text-[#7A7A7A] hover:text-[#EDEDED] transition-colors duration-200">Testimonies</a>
             <a href="#findings" class="mobile-link text-sm font-sans uppercase tracking-widest text-[#7A7A7A] hover:text-[#EDEDED] transition-colors duration-200">Findings</a>
@@ -66,11 +68,9 @@
     <!-- Hero Section -->
     <header class="relative min-h-screen flex flex-col justify-center items-center text-center px-6 md:px-12 pt-20">
         <div class="max-w-4xl mx-auto">
-            <h1 class="text-5xl md:text-7xl lg:text-8xl font-serif leading-tight mb-8">
-                The Lived Impact of <br class="hidden md:block"/> Global Injustice.
-            </h1>
+            <h1>Echoes in Dayton</h1>
             <p class="text-lg md:text-xl text-[#7A7A7A] font-sans max-w-2xl mx-auto leading-relaxed">
-                Documenting vicarious traumatization, social fractures, and political disillusionment within the Greater Dayton Area resulting from the Gaza genocide.
+                Sixteen people in Greater Dayton describe how the genocide in Gaza has affected their relationships, mental health and political lives.
             </p>
             <div class="mt-16 w-[1px] h-24 bg-[#8C0D0D] mx-auto"></div>
         </div>
@@ -200,7 +200,7 @@
     </section>
 
     <!-- Research Methodology Footnote -->
-    <footer id="methodology" class="pt-32 pb-12 px-6 md:px-12 max-w-7xl mx-auto text-sm text-[#7A7A7A]">
+    <section id="methodology" class="pt-32 pb-12 px-6 md:px-12 max-w-7xl mx-auto text-sm text-[#7A7A7A]">
         <div class="border-t border-[#1A1A1A] pt-12 grid md:grid-cols-2 gap-12">
             <div>
                 <h4 class="font-serif text-[#EDEDED] text-lg mb-4">Research Framework</h4>
@@ -223,7 +223,7 @@
                 </p>
             </div>
         </div>
-    </footer>
+    </section>
 
     <!-- Interactive Scripts -->
     <script>
@@ -247,7 +247,7 @@
 
         // Mobile Menu Toggle
         const menuToggle = document.getElementById('menu-toggle');
-        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileMenu = document.getElementById('dayton-menu');
         let isMenuOpen = false;
 
         menuToggle.addEventListener('click', () => {
@@ -259,7 +259,7 @@
             } else {
                 mobileMenu.classList.add('hidden');
                 mobileMenu.classList.remove('flex');
-                menuToggle.innerHTML = '<i data-lucide="menu"></i>';
+                menuToggle.innerHTML = 'Study sections ↓';
             }
             lucide.createIcons();
         });
@@ -271,11 +271,11 @@
                 isMenuOpen = false;
                 mobileMenu.classList.add('hidden');
                 mobileMenu.classList.remove('flex');
-                menuToggle.innerHTML = '<i data-lucide="menu"></i>';
+                menuToggle.innerHTML = 'Study sections ↓';
                 lucide.createIcons();
             });
         });
     </script>
-    <script src="./assets/site-shell.js?v=story-1" defer></script>
+    <script src="./assets/site-shell.js?v=brand-1" defer></script>
 </body>
 </html>

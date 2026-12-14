@@ -26,7 +26,7 @@
     <meta name="twitter:description" content="A digital historical record documenting the crisis. 680,000+ estimated casualties. Preserving truth, resisting erasure.">
     <meta name="twitter:image" content="https://i.postimg.cc/x1fDcLY5/Eo-G-Divide-Social-Media-Thumbail.png">
 
-    <link rel="icon" href="/assets/favicon.png?v=20260803" type="image/png">
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Echoes of Gaza: A Historical Archive</title>
@@ -94,51 +94,6 @@
         .goog-te-gadget-icon { display: none !important; }
         .goog-te-menu-value span { color: #888 !important; border-left: none !important; }
 
-        /* Hero Section Styling - Solemn Depth */
-        .hero-section {
-            background: radial-gradient(ellipse 100% 70% at 50% 20%, #1a0305 0%, #050505 70%);
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            position: relative;
-            overflow: hidden;
-        }
-        .hero-section::before {
-            content: '';
-            position: absolute; top: 0; left: 50%;
-            transform: translateX(-50%);
-            width: 1px; height: 100px;
-            background: linear-gradient(to bottom, transparent, #5c0f1c);
-        }
-        .hero-eyebrow {
-            font-size: 0.65rem; letter-spacing: 0.3em;
-            text-transform: uppercase; color: #C9A84C;
-            margin-bottom: 24px;
-            display: flex; align-items: center; gap: 12px;
-        }
-        .hero-eyebrow::before, .hero-eyebrow::after {
-            content: ''; display: block;
-            width: 40px; height: 1px; background: #7a6130;
-        }
-        .hero-title {
-            font-family: 'DM Serif Display', serif;
-            font-size: clamp(3.5rem, 10vw, 9rem);
-            line-height: 0.92; letter-spacing: -0.02em;
-            color: #fff; text-align: center; margin-bottom: 8px;
-        }
-        .hero-title-sub {
-            font-family: 'DM Serif Display', serif;
-            font-size: clamp(2.2rem, 6vw, 5.5rem);
-            line-height: 1; letter-spacing: -0.01em;
-            color: #9B1B30; text-align: center; margin-bottom: 32px;
-        }
-        .hero-lead {
-            max-width: 560px; text-align: center;
-            font-size: 0.95rem; font-weight: 300;
-            color: rgba(200,192,180,0.75);
-            line-height: 1.9; margin-bottom: 56px;
-        }
-        
         /* Navigation - Minimal & Calm */
         .nav-glass {
             background: rgba(5, 5, 5, 0.95);
@@ -368,9 +323,11 @@
         .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
     </style>
     <link rel="stylesheet" href="./assets/site-shell.css?v=story-1">
+<link rel="icon" href="/assets/favicon.png">
+  <link rel="stylesheet" href="/assets/site-brand.css">
 </head>
 
-<body class="antialiased selection:bg-red-900 selection:text-white">
+<body data-page="indexLITE" class="antialiased selection:bg-red-900 selection:text-white">
     <!-- Navigation -->
     <header class="nav-glass fixed w-full top-0 z-50 flex items-center">
         <div class="max-w-7xl mx-auto px-6 lg:px-8 w-full">
@@ -417,17 +374,17 @@
                         </button>
                         <div id="resources-menu-dropdown" class="absolute left-1/2 -translate-x-1/2 top-full pt-4 w-48 hidden group-hover:block z-50">
                             <div class="bg-[#0a0a0a] border border-[#222] shadow-2xl">
-                             <a href="https://echoesofgaza.org/podcast" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">EoG Podcast</a>
+                             <a href="/podcast" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">EoG Podcast</a>
                                 <a href="#quotes" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Quotes & Resources</a>
-                                <a href="https://echoesofgaza.org/events" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Events</a>
+                                <a href="/events" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Events</a>
                                 <a href="./about.html#faq" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">FAQ</a>
-                                <a href="https://echoesofgaza.org/toolkit" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Toolkit</a>
+                                <a href="/toolkit" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Toolkit</a>
                 
                             </div>
                         </div>
                     </div>
 
-                    <a href="https://echoesofgaza.org/collab" class="btn-primary px-5 py-2 rounded text-xs uppercase tracking-wider hidden md:block">
+                    <a href="/collab" class="btn-primary px-5 py-2 rounded text-xs uppercase tracking-wider hidden md:block">
                         Submit Evidence
                     </a>
                 </nav>
@@ -457,55 +414,25 @@
             <a href="#geolocation" class="mobile-nav-link text-gray-400 hover:text-white transition">Maps</a>
             <a href="#victims" class="mobile-nav-link text-gray-400 hover:text-white transition">Victims</a>
             <a href="#quotes" class="mobile-nav-link text-gray-400 hover:text-white transition">Resources</a>
-            <a href="https://echoesofgaza.org/events" class="mobile-nav-link text-gray-400 hover:text-white transition">Events</a>
-            <a href="https://echoesofgaza.org/podcast"  class="mobile-nav-link text-gray-400 hover:text-white transition">EOG Podcast</a>
+            <a href="/events" class="mobile-nav-link text-gray-400 hover:text-white transition">Events</a>
+            <a href="/podcast"  class="mobile-nav-link text-gray-400 hover:text-white transition">EOG Podcast</a>
             <a href="./about.html" class="mobile-nav-link text-gray-400 hover:text-white transition">About</a>
-            <a href="https://echoesofgaza.org/collab" class="mobile-nav-link btn-primary px-8 py-3 rounded text-sm uppercase">Submit Evidence</a>
+            <a href="/collab" class="mobile-nav-link btn-primary px-8 py-3 rounded text-sm uppercase">Submit Evidence</a>
         </nav>
     </div>
 
     <!-- MAIN CONTENT -->
     <main>
-        <section class="hero-section pt-32 pb-12">
-            <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10 w-full">
-                <div class="text-center flex flex-col items-center">
-                    <div class="hero-eyebrow">A Digital Historical Record</div>
-                    <h1 class="flex flex-col items-center">
-                        <span class="hero-title">GENOCIDE</span>
-                        <span class="hero-title-sub">ARCHIVE</span>
-                    </h1>
-                    <p class="hero-lead">
-                        Documenting war crimes, crimes against humanity, and systematic aggression committed against Palestinian civilians since October 7, 2023.
-                    </p>
-                    
-                    <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-5xl mx-auto mb-16 w-full">
-                        <a href="https://just-international.org/articles/we-are-missing-680000-souls-gaza-the-most-public-hidden-genocide/" target="_blank" class="stat-card block p-6 text-center cursor-pointer group">
-                            <div id="casualty-stat" class="text-2xl font-bold text-white/90 mb-2">680,000+</div>
-                            <div class="text-xs text-gray-500 uppercase tracking-[0.15em]">Est. Casualties</div>
-                        </a>
-                        <a href="https://stopmurderingjournalists.com/" target="_blank" class="stat-card block p-6 text-center cursor-pointer">
-                            <div id="journalist-stat" class="text-2xl font-bold text-white/90 mb-2">355+</div>
-                            <div class="text-xs text-gray-500 uppercase tracking-[0.15em]">Journalists</div>
-                        </a>
-                        <div class="stat-card p-6 text-center">
-                            <div id="days-stat-hero" class="text-2xl font-bold text-white/90 mb-2">...</div>
-                            <div class="text-xs text-gray-500 uppercase tracking-[0.15em]">Days</div>
-                        </div>
-                        <a href="#gaza-displacement-maps" class="stat-card block p-6 text-center cursor-pointer">
-                            <div class="text-3xl font-bold text-white/90 mb-2">54%</div>
-                            <div class="text-xs text-gray-500 uppercase tracking-[0.15em]">Kill Zone</div>
-                        </a>
-                    </div>
-
-                    <div class="mb-20 text-center opacity-60">
-                        <p class="text-sm font-serif italic text-gray-400">"We record so the world cannot say they did not know."</p>
-                    </div>
-
-                    <div class="flex flex-col sm:flex-row items-center justify-center gap-6 w-full">
-                        <a href="https://echoesofgaza.org/primary" class="btn-secondary px-8 py-3 rounded text-sm uppercase tracking-widest w-64 text-center">Primary Sources</a>
-                        <a href="#articles" id="explore-archive-btn" class="btn-primary px-8 py-3 rounded text-sm uppercase tracking-widest w-64 text-center">Secondary Sources</a>
-                    </div>
+        <section id="top" class="opening">
+            <div class="cover">
+                <div class="measure">
+                    <h1>Genocide<br>Archive</h1>
+                    <p>Reporting, testimony and visual evidence of crimes against Palestinian civilians since October&nbsp;7,&nbsp;2023.</p>
+                    <div class="entries"><a href="#articles" id="explore-archive-btn">Browse articles <span>↓</span></a><a href="/primary">Primary sources <span>→</span></a></div>
                 </div>
+            </div>
+            <div class="measure" id="figures">
+                <a href="/#figures">View figures and definitions in the full archive →</a>
             </div>
         </section>
 
@@ -788,12 +715,12 @@
                     <div class="card-modern p-8 flex flex-col items-center">
                         <h4 class="font-serif font-bold text-white mb-3">Toolkit</h4>
                         <p class="text-gray-500 text-xs mb-6 flex-grow leading-relaxed">A toolkit to help advocate for sustainable peace and accountability.</p>
-                        <a href="https://echoesofgaza.org/toolkit" class="mt-auto btn-dark-uniform text-xs uppercase tracking-widest py-2 px-6 rounded">Toolkit</a>
+                        <a href="/toolkit" class="mt-auto btn-dark-uniform text-xs uppercase tracking-widest py-2 px-6 rounded">Toolkit</a>
                     </div>
                      <div class="card-modern p-8 flex flex-col items-center">
                         <h4 class="font-serif font-bold text-white mb-3">Zionism Divide</h4>
                         <p class="text-gray-500 text-xs mb-6 flex-grow leading-relaxed">Understanding the distinction between Zionism and Anti-Zionism.</p>
-                        <a href="https://echoesofgaza.org/zionism_divide" class="mt-auto btn-dark-uniform text-xs uppercase tracking-widest py-2 px-6 rounded">Quiz</a>
+                        <a href="/zionism_divide" class="mt-auto btn-dark-uniform text-xs uppercase tracking-widest py-2 px-6 rounded">Quiz</a>
                     </div>
                     <div class="card-modern p-8 flex flex-col items-center">
                         <h4 class="font-serif font-bold text-white mb-3">Statements</h4>
@@ -897,7 +824,7 @@
         </div>
        <div class="max-w-7xl mx-auto px-6 lg:px-8 mt-20 border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center text-[10px] text-gray-700 uppercase tracking-wider">
     <p>© 2026 Echoes of Gaza. <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" class="underline hover:text-gray-500">CC BY-NC-SA 4.0</a>.</p>
-    <a href="https://echoesofgaza.org/admin.html" class="mt-4 md:mt-0 hover:text-gray-500 transition">Admin Portal</a>
+    <a href="/admin.html" class="mt-4 md:mt-0 hover:text-gray-500 transition">Admin Portal</a>
 </div>
     </footer>
 
@@ -927,7 +854,7 @@
                 <p class="text-gray-400 text-xs mb-8 leading-7 text-left border-l border-white/10 pl-6 italic">
                     "It is not every day a Jewish anti-Zionist voice appears in a Jewish community paper... Zionism is being questioned more openly within Jewish communities."
                 </p>
-                <a href="https://echoesofgaza.org/11282025pr" target="_blank" class="btn-secondary w-full py-3 text-xs uppercase tracking-widest">Read Statement</a>
+                <a href="/11282025pr" target="_blank" class="btn-secondary w-full py-3 text-xs uppercase tracking-widest">Read Statement</a>
             </div>
         </div>
     </div>
@@ -948,7 +875,7 @@
     let currentSlide = 0;
 
 let articles = [];
-let currentlyDisplayedArticles = [];
+
 
 async function loadArticles() {
     try {
@@ -964,7 +891,7 @@ async function loadArticles() {
         console.log(`Loaded ${articles.length} articles`);
 
         populateFilters();
-        renderArticles(articles);
+        renderArticles(articles); initEmbeddedQuiz(); updateBiasToolPreview();
 
     } catch (error) {
         console.error('Failed to load articles:', error);
@@ -1399,7 +1326,7 @@ document.addEventListener('DOMContentLoaded', loadArticles);
         // --- EMBEDDED QUIZ LOGIC ---
         window.initEmbeddedQuiz = () => {
              const article = articles[Math.floor(Math.random() * articles.length)];
-             currentQuizArticle = article;
+             if (!article) return; currentQuizArticle = article;
              const realHeadline = article.title;
              const fakeHeadline = getSwappedText(realHeadline);
              if(fakeHeadline === realHeadline) return window.initEmbeddedQuiz();
@@ -1618,7 +1545,7 @@ document.addEventListener('DOMContentLoaded', loadArticles);
             setupCarousel();
             populateFilters();
             
-            renderCasualtyChart();
+            if(window.Chart) renderCasualtyChart();
             updateBiasToolPreview();
 
             // Ensure nav links for hidden sections reveal them before scrolling
@@ -1633,7 +1560,7 @@ document.addEventListener('DOMContentLoaded', loadArticles);
                             if (href === '#casualty-graph') {
                                 const btn = document.getElementById('view-timeline-btn');
                                 if(btn) btn.innerText = 'Close Timeline';
-                                renderCasualtyChart();
+                                if(window.Chart) renderCasualtyChart();
                             }
                             if (href === '#bias-tool-controls') {
                                 const btn = document.getElementById('view-bias-tool-btn');
@@ -2045,6 +1972,6 @@ document.addEventListener('DOMContentLoaded', loadArticles);
             root.render(<StoryGenerator />);
         }
     </script>
-    <script src="./assets/site-shell.js?v=story-1" defer></script>
+    <script src="./assets/site-shell.js?v=brand-1" defer></script>
 </body>
 </html>

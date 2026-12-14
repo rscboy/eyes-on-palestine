@@ -9,7 +9,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="icon" href="/assets/favicon.png?v=20260803" type="image/png">
+
 <meta name="robots" content="index, follow">
     <meta name="description" content="Direct, unedited primary-source evidence documenting the genocide and ethnic cleansing of the Palestinian people.">
     <link rel="canonical" href="https://echoesofgaza.org/primary">
@@ -107,15 +107,17 @@
         }
     </style>
     <link rel="stylesheet" href="./assets/site-shell.css?v=story-1">
+<link rel="icon" href="/assets/favicon.png">
+  <link rel="stylesheet" href="/assets/site-brand.css">
 </head>
-<body class="bg-void text-bone min-h-screen font-body selection:bg-blood selection:text-white antialiased">
+<body data-page="primary" class="bg-void text-bone min-h-screen font-body selection:bg-blood selection:text-white antialiased">
 
     <!-- Global Header -->
     <header class="nav-glass fixed w-full top-0 z-50 flex items-center">
         <div class="max-w-7xl mx-auto px-6 lg:px-8 w-full">
             <div class="flex justify-between items-center h-full">
                 <!-- Updated link to echoesofgaza.org -->
-                <a href="https://echoesofgaza.org" id="nav-logo" class="flex flex-col items-start opacity-80 hover:opacity-100 transition-opacity">
+                <a href="/" id="nav-logo" class="flex flex-col items-start opacity-80 hover:opacity-100 transition-opacity">
                     <span class="text-xs font-serif text-white tracking-[0.2em] uppercase">Echoes of Gaza</span>
                 </a>
 
@@ -127,10 +129,10 @@
                         <!-- Wrapper with top padding to bridge the hover gap -->
                         <div id="archive-menu-dropdown" class="absolute left-1/2 -translate-x-1/2 top-full pt-4 w-48 hidden group-hover:block z-50">
                             <div class="bg-[#0a0a0a] border border-[#222] shadow-2xl">
-                                <a href="https://echoesofgaza.org/#articles" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Articles</a>
-                                <a href="https://echoesofgaza.org/#books" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Books</a>
-                                <a href="https://echoesofgaza.org/#videos" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Interviews</a>
-                                <a href="https://echoesofgaza.org/#films" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Documentaries</a>
+                                <a href="/#articles" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Articles</a>
+                                <a href="/#books" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Books</a>
+                                <a href="/#videos" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Interviews</a>
+                                <a href="/#films" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Documentaries</a>
                             </div>
                         </div>
                     </div>
@@ -141,15 +143,15 @@
                         </button>
                         <div id="tools-menu-dropdown" class="absolute left-1/2 -translate-x-1/2 top-full pt-4 w-48 hidden group-hover:block z-50">
                             <div class="bg-[#0a0a0a] border border-[#222] shadow-2xl">
-                                <a href="https://echoesofgaza.org/#narrative-test-section" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Narratives</a>
-                                <a href="https://echoesofgaza.org/#casualty-graph" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Timeline</a>
-                                <a href="https://echoesofgaza.org/#bias-tool-controls" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Racial Bias Tool</a>
+                                <a href="/#narrative-test-section" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Narratives</a>
+                                <a href="/#casualty-graph" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Timeline</a>
+                                <a href="/#bias-tool-controls" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Racial Bias Tool</a>
                             </div>
                         </div>
                     </div>
 
-                    <a href="https://echoesofgaza.org/#geolocation" class="nav-link">Maps</a>
-                    <a href="https://echoesofgaza.org/#victims" class="nav-link">Victims</a>
+                    <a href="/#geolocation" class="nav-link">Maps</a>
+                    <a href="/#victims" class="nav-link">Victims</a>
 
                     <div class="relative group">
                         <button id="resources-menu-button" class="nav-link flex items-center">
@@ -157,14 +159,14 @@
                         </button>
                         <div id="resources-menu-dropdown" class="absolute left-1/2 -translate-x-1/2 top-full pt-4 w-48 hidden group-hover:block z-50">
                             <div class="bg-[#0a0a0a] border border-[#222] shadow-2xl">
-                                <a href="https://echoesofgaza.org/#quotes" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Quotes & Resources</a>
-                                <a href="https://echoesofgaza.org/events" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Events</a>
-                                <a href="https://echoesofgaza.org/#faq" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">FAQ</a>
+                                <a href="/#quotes" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Quotes & Resources</a>
+                                <a href="/events" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Events</a>
+                                <a href="/#faq" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">FAQ</a>
                             </div>
                         </div>
                     </div>
 
-                    <a href="https://echoesofgaza.org/collab" class="btn-primary px-5 py-2 rounded text-xs uppercase tracking-wider hidden md:block">
+                    <a href="/collab" class="btn-primary px-5 py-2 rounded text-xs uppercase tracking-wider hidden md:block">
                         Submit Evidence
                     </a>
                 </nav>
@@ -187,39 +189,26 @@
         
         <!-- Header Section -->
         <header class="mb-12 text-center max-w-3xl mx-auto">
-            <h1 class="font-heading text-3xl md:text-4xl lg:text-5xl font-semibold mb-6 text-white">Direct Evidence</h1>
+            <h1 class="font-heading text-3xl md:text-4xl lg:text-5xl font-semibold mb-6 text-white">Primary sources</h1>
             
             <div class="max-w-xl mx-auto space-y-4 text-base leading-relaxed text-ash">
-                <!-- Mobile Text -->
-                <p class="md:hidden">
-                    Documenting the genocide and ethnic cleansing of the Palestinian people. These records serve as unedited evidence.
-                </p>
-                <!-- Desktop Text -->
-                <p class="hidden md:block">
-                    This archive documents the genocide, ethnic cleansing, and systematic dehumanization of the Palestinian people. The records below serve as testimonial evidence. They are presented without editorial alteration to preserve the integrity of the witness accounts.
-                </p>
+                <p>Firsthand accounts and original records documenting the genocide, ethnic cleansing and systematic dehumanization of Palestinians. Witness accounts appear without editorial changes.</p>
             </div>
 
             <div class="mt-6 border-l-2 border-blood pl-4 text-left max-w-xl mx-auto">
                 <p class="text-sm font-ui text-neutral-400">
-                    <span class="text-blood font-semibold uppercase tracking-wider text-xs block mb-1">Archive Note</span>
-                    <!-- Mobile Text -->
-                    <span class="md:hidden">Verified records. Sensitive content warnings apply.</span>
-                    <!-- Desktop Text -->
-                    <span class="hidden md:inline">All records indexed here have been reviewed and approved for authenticity. Sensitive content warnings apply to the entirety of this collection.</span>
-                </p>
-            </div>
+                    The archive reviews these records for authenticity. Sensitive content warnings apply throughout this collection.</p></div>
         </header>
 
         <!-- Source navigation: this page holds two distinct collections -->
         <nav aria-label="Jump to a source collection" class="mb-16 max-w-3xl mx-auto grid grid-cols-1 sm:grid-cols-2 gap-3">
             <a href="#eog-sources" class="group border border-border-dim hover:border-neutral-500 bg-charcoal/40 px-5 py-4 transition-colors">
-                <span class="font-ui text-[10px] uppercase tracking-[0.22em] text-blood font-semibold block mb-1">Collection I</span>
+
                 <span class="font-heading text-lg text-white block group-hover:text-white">Echoes of Gaza — Curated Sources</span>
                 <span class="font-ui text-[11px] text-ash">Individually reviewed &amp; approved records ↓</span>
             </a>
             <a href="#genocide-archive" class="group border border-border-dim hover:border-neutral-500 bg-charcoal/40 px-5 py-4 transition-colors">
-                <span class="font-ui text-[10px] uppercase tracking-[0.22em] text-blood font-semibold block mb-1">Collection II</span>
+
                 <span class="font-heading text-lg text-white block group-hover:text-white">The Genocide Archive — Israel&nbsp;Exposed</span>
                 <span class="font-ui text-[11px] text-ash">94,000+ primary-source clips &amp; photos ↓</span>
             </a>
@@ -227,8 +216,8 @@
 
         <!-- ===== Collection I: Echoes of Gaza's own curated sources ===== -->
         <div id="eog-sources" class="scroll-mt-28 mb-8 border-b border-border-dim pb-6">
-            <span class="font-ui text-[10px] uppercase tracking-[0.22em] text-blood font-semibold block mb-2">Collection I · Echoes of Gaza</span>
-            <h2 class="font-heading text-2xl md:text-3xl font-semibold text-white mb-2">Our Curated Primary Sources</h2>
+
+            <h2 class="font-heading text-2xl md:text-3xl font-semibold text-white mb-2">Records reviewed by Echoes of Gaza</h2>
             <p class="text-sm text-ash max-w-2xl">Records gathered and individually reviewed by Echoes of Gaza — each retaining its source, date, authorship, and document type.</p>
         </div>
 
@@ -322,7 +311,7 @@
 
         <!-- ===== Collection II: The Genocide Archive (Israel Exposed) ===== -->
         <div id="genocide-archive" class="scroll-mt-28 mt-16 pt-12 border-t border-border-dim">
-            <span class="font-ui text-[10px] uppercase tracking-[0.22em] text-blood font-semibold block mb-3">Collection II · Israel&nbsp;Exposed</span>
+
 
             <!-- Partner Archive: Genocide Archive (Israel Exposed) -->
             <section aria-labelledby="partner-archive-heading" class="border border-border-dim bg-charcoal/40">
@@ -643,7 +632,7 @@
         </div>
         <div class="max-w-7xl mx-auto px-6 lg:px-8 mt-20 border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center text-[10px] text-gray-700 uppercase tracking-wider">
             <p>© 2026 Echoes of Gaza. <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" class="underline hover:text-gray-500">CC BY-NC-SA 4.0</a>.</p>
-            <a href="https://echoesofgaza.org/admin.html" class="mt-4 md:mt-0 hover:text-gray-500 transition">Admin Portal</a>
+            <a href="/admin.html" class="mt-4 md:mt-0 hover:text-gray-500 transition">Admin Portal</a>
         </div>
     </footer>
 
@@ -1032,6 +1021,6 @@
         });
 
     </script>
-    <script src="./assets/site-shell.js?v=story-1" defer></script>
+    <script src="./assets/site-shell.js?v=brand-1" defer></script>
 </body>
 </html>

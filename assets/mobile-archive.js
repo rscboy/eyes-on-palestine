@@ -1,13 +1,5 @@
-// Reuse existing controls and content, restoring their exact DOM positions on desktop.
 document.addEventListener('DOMContentLoaded', () => {
   const phone = window.matchMedia('(max-width: 640px)');
-  const statistics = document.getElementById('mobile-statistics-content');
-  const elements = ['.hero-stats-grid', '.archive-methodology', '.hero-actions'].map(selector => {
-    const element = document.querySelector(selector);
-    const anchor = document.createComment('Desktop content position');
-    element.before(anchor);
-    return { element, anchor };
-  });
   const search = document.getElementById('article-search');
   const originalPlaceholder = search.placeholder;
   const grid = document.getElementById('article-grid');
@@ -46,20 +38,11 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
   const layout = () => {
-    elements.forEach(({ element, anchor }) => {
-      if (phone.matches) statistics.append(element);
-      else anchor.after(element);
-    });
     adaptActions();
     search.placeholder = phone.matches ? 'Search the archive' : originalPlaceholder;
   };
   layout();
   phone.addEventListener('change', layout);
-  document.querySelector('.mobile-search-entry').addEventListener('click', event => {
-    event.preventDefault();
-    search.focus({ preventScroll: true });
-    document.getElementById('articles').scrollIntoView({ behavior: 'instant' });
-  });
   document.getElementById('mobile-reset-filters').addEventListener('click', () => {
     document.getElementById('clear-button').click();
   });

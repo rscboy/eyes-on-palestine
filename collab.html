@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="icon" href="/assets/favicon.png?v=20260803" type="image/png">
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Submit Evidence | Echoes of Gaza</title>
@@ -544,15 +544,17 @@
         }
     </style>
     <link rel="stylesheet" href="./assets/site-shell.css?v=story-1">
+<link rel="icon" href="/assets/favicon.png">
+  <link rel="stylesheet" href="/assets/site-brand.css">
 </head>
-<body data-story-welcome="off" class="min-h-screen flex flex-col">
+<body data-page="collab" data-story-welcome="off" class="min-h-screen flex flex-col">
 
     <!-- Header / Logo Section -->
     <header class="nav-glass fixed w-full top-0 z-50 flex items-center">
         <div class="max-w-7xl mx-auto px-6 lg:px-8 w-full">
             <div class="flex justify-between items-center h-full">
                 <!-- Updated logo link -->
-                <a href="https://echoesofgaza.org" id="nav-logo" class="flex flex-col items-start opacity-80 hover:opacity-100 transition-opacity">
+                <a href="/" id="nav-logo" class="flex flex-col items-start opacity-80 hover:opacity-100 transition-opacity">
                     <span class="text-xs font-serif text-white tracking-[0.2em] uppercase">Echoes of Gaza</span>
                 </a>
 
@@ -564,10 +566,10 @@
                         <!-- Wrapper with top padding to bridge the hover gap -->
                         <div id="archive-menu-dropdown" class="absolute left-1/2 -translate-x-1/2 top-full pt-4 w-48 hidden group-hover:block z-50">
                             <div class="bg-[#0a0a0a] border border-[#222] shadow-2xl">
-                                <a href="https://echoesofgaza.org/#articles" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Articles</a>
-                                <a href="https://echoesofgaza.org/#books" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Books</a>
-                                <a href="https://echoesofgaza.org/#videos" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Interviews</a>
-                                <a href="https://echoesofgaza.org/#films" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Documentaries</a>
+                                <a href="/#articles" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Articles</a>
+                                <a href="/#books" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Books</a>
+                                <a href="/#videos" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Interviews</a>
+                                <a href="/#films" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Documentaries</a>
                             </div>
                         </div>
                     </div>
@@ -578,15 +580,15 @@
                         </button>
                         <div id="tools-menu-dropdown" class="absolute left-1/2 -translate-x-1/2 top-full pt-4 w-48 hidden group-hover:block z-50">
                             <div class="bg-[#0a0a0a] border border-[#222] shadow-2xl">
-                                <a href="https://echoesofgaza.org/#narrative-test-section" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Narratives</a>
-                                <a href="https://echoesofgaza.org/#casualty-graph" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Timeline</a>
-                                <a href="https://echoesofgaza.org/#bias-tool-controls" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Racial Bias Tool</a>
+                                <a href="/#narrative-test-section" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Narratives</a>
+                                <a href="/#casualty-graph" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Timeline</a>
+                                <a href="/#bias-tool-controls" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Racial Bias Tool</a>
                             </div>
                         </div>
                     </div>
 
-                    <a href="https://echoesofgaza.org/#geolocation" class="nav-link">Maps</a>
-                    <a href="https://echoesofgaza.org/#victims" class="nav-link">Victims</a>
+                    <a href="/#geolocation" class="nav-link">Maps</a>
+                    <a href="/#victims" class="nav-link">Victims</a>
 
                     <div class="relative group">
                         <button id="resources-menu-button" class="nav-link flex items-center">
@@ -594,10 +596,10 @@
                         </button>
                         <div id="resources-menu-dropdown" class="absolute left-1/2 -translate-x-1/2 top-full pt-4 w-48 hidden group-hover:block z-50">
                             <div class="bg-[#0a0a0a] border border-[#222] shadow-2xl">
-                                <a href="https://echoesofgaza.org/#quotes" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Quotes & Resources</a>
+                                <a href="/#quotes" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Quotes & Resources</a>
                                 <!-- Removed target="_blank" per instructions -->
-                                <a href="https://echoesofgaza.org/events" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Events</a>
-                                <a href="https://echoesofgaza.org/#faq" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">FAQ</a>
+                                <a href="/events" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Events</a>
+                                <a href="/#faq" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">FAQ</a>
                             </div>
                         </div>
                     </div>
@@ -618,17 +620,17 @@
     <!-- Main Content -->
     <!-- Added pt-32 to account for fixed header -->
     <main class="w-full max-w-3xl mx-auto px-6 md:px-8 pb-24 pt-32">
-        <nav aria-label="Breadcrumb" class="text-xs text-gray-400 mb-5"><a href="/" class="underline hover:text-white">Echoes of Gaza</a> / Submit Evidence</nav>
-        <h1 class="font-serif text-4xl md:text-5xl text-white mb-6">Submit Evidence</h1>
+
+        <h1 class="font-serif text-4xl md:text-5xl text-white mb-6">Submit evidence</h1>
         
         <!-- Introduction Text -->
         <div class="mb-12">
             <!-- Removed the large "Form Card" wrapper to follow "No cards" rule -->
             <p class="text-lg md:text-xl text-gray-200 mb-6 font-serif leading-relaxed">
-                This is a Gaza genocide collaborative. Submit articles that document the ongoing genocide, ethnic cleansing, displacement, dehumanization, and subjugation of the Palestinian people.
+                Share an article or primary source documenting the genocide, displacement or persecution of Palestinians.
             </p>
             
-            <div class="note-block text-sm">
+            <div class="note-block contribution-note text-sm">
                 <p class="font-semibold text-gray-400 uppercase tracking-wider text-xs mb-2 not-italic font-sans">Note on Contribution</p>
                 <p>
                     This is an open-source project. Contributions are curated from individuals from the collective based on a history of acting in good faith toward Palestinian liberation. All submissions will be reviewed to ensure they align with the mission of Echoes of Gaza.
@@ -942,7 +944,7 @@
         </div>
         <div class="max-w-7xl mx-auto px-6 lg:px-8 mt-20 border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center text-[10px] text-gray-700 uppercase tracking-wider">
             <p>© 2026 Echoes of Gaza. <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" class="underline hover:text-gray-500">CC BY-NC-SA 4.0</a>.</p>
-            <a href="https://echoesofgaza.org/admin.html" class="mt-4 md:mt-0 hover:text-gray-500 transition">Admin Portal</a>
+            <a href="/admin.html" class="mt-4 md:mt-0 hover:text-gray-500 transition">Admin Portal</a>
         </div>
     </footer>
 
@@ -2825,6 +2827,6 @@
           }
         });
       </script>
-    <script src="./assets/site-shell.js?v=perf-1" defer></script>
+    <script src="./assets/site-shell.js?v=brand-1" defer></script>
 </body>
 </html>

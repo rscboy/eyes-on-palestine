@@ -6,23 +6,11 @@
   body { overflow-x: clip; }
   .mobile-only { display: block; }
   .hero-desktop-copy { display: none; }
-  .hero-section { padding-top: 5rem !important; padding-bottom: 0 !important; }
-  .hero-eyebrow { font-size: .65rem; letter-spacing: .12em; }
-  .hero-lead { font-size: 1rem; line-height: 1.6; color: #d0cbcb; margin-bottom: 1.25rem; }
-  .mobile-entry-actions { display: grid; gap: .5rem; width: 100%; max-width: 25rem; }
-  .mobile-entry-actions a { display: flex; align-items: center; justify-content: center; gap: .5rem; min-height: 48px; border: 1px solid #5a3437; border-radius: 4px; font-size: 1rem; color: #f4eeee; background: #100b0c; }
-  .mobile-entry-actions .mobile-search-entry { background: #990e25; border-color: #b52a40; font-weight: 600; }
-  .mobile-statistics { width: 100%; margin-top: .75rem; text-align: left; }
-  .mobile-statistics > summary { min-height: 48px; padding: .65rem .25rem; color: #c2b7aa; font-size: .875rem; cursor: pointer; }
-  #mobile-statistics-content { padding: .75rem 0; }
   .hero-stats-grid { max-width: none; }
   .hero-stats-grid .stat-card > div:last-child { font-size: .75rem !important; color: #c9c3c3; letter-spacing: .04em; }
   .archive-methodology { margin: .5rem 0 1rem; }
   .archive-methodology summary { font-size: .75rem; letter-spacing: .05em; }
   .archive-methodology-item span { font-size: .875rem; color: #b8b2a8; }
-  .hero-quote { display: none; }
-  .hero-actions { margin: 0 auto; }
-  .hero-actions a { font-size: .75rem !important; min-height: 44px; letter-spacing: .04em !important; }
   #articles { scroll-margin-top: 0; }
   main > #articles { padding-top: 1.5rem !important; }
   #articles h2 { margin-bottom: 1rem; }

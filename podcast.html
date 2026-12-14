@@ -9,7 +9,7 @@
     <meta name="description" content="A living audio archive documenting Palestinian voices, testimony, resistance, and truth. The Echoes of Gaza Podcast serves as an audio extension of the historical record.">
     <meta name="keywords" content="Gaza podcast, Palestine podcast, Historical archive, Documentation, Evidentiary record">
     <link rel="canonical" href="https://echoesofgaza.org/podcast">
-    <link rel="icon" href="/assets/favicon.png?v=20260803" type="image/png">
+
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Echoes of Gaza">
     <meta property="og:title" content="Echoes of Gaza Podcast | Audio Documentation">
@@ -149,15 +149,17 @@
         }
     </style>
     <link rel="stylesheet" href="./assets/site-shell.css?v=story-1">
+<link rel="icon" href="/assets/favicon.png">
+  <link rel="stylesheet" href="/assets/site-brand.css">
 </head>
-<body class="antialiased min-h-screen flex flex-col items-center">
+<body data-page="podcast" class="antialiased min-h-screen flex flex-col items-center">
 
     <!-- Header -->
     <header class="nav-glass fixed w-full top-0 z-50 flex items-center justify-center">
         <div class="max-w-7xl mx-auto px-6 lg:px-8 w-full">
             <div class="flex justify-between items-center h-full">
                 <!-- LOGO UPDATED LINK -->
-                <a href="https://echoesofgaza.org" id="nav-logo" class="flex flex-col items-start opacity-80 hover:opacity-100 transition-opacity">
+                <a href="/" id="nav-logo" class="flex flex-col items-start opacity-80 hover:opacity-100 transition-opacity">
                     <span class="text-xs font-serif text-white tracking-[0.2em] uppercase">Echoes of Gaza</span>
                 </a>
 
@@ -200,13 +202,13 @@
                         <div id="resources-menu-dropdown" class="absolute left-1/2 -translate-x-1/2 top-full pt-4 w-48 hidden group-hover:block z-50">
                             <div class="bg-[#0a0a0a] border border-[#222] shadow-2xl">
                                 <a href="#quotes" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Quotes & Resources</a>
-                                <a href="https://echoesofgaza.org/events" target="_blank" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Events</a>
+                                <a href="/events" target="_blank" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">Events</a>
                                 <a href="./about.html#faq" class="block px-6 py-3 text-xs hover:bg-[#151515] transition text-gray-400 hover:text-white">FAQ</a>
                             </div>
                         </div>
                     </div>
 
-                    <a href="https://echoesofgaza.org/collab" class="btn-primary px-5 py-2 rounded text-xs uppercase tracking-wider hidden md:block">
+                    <a href="/collab" class="btn-primary px-5 py-2 rounded text-xs uppercase tracking-wider hidden md:block">
                         Submit Evidence
                     </a>
                 </nav>
@@ -230,7 +232,7 @@
                 <a href="#geolocation" class="block text-sm text-archive-muted hover:text-white uppercase tracking-widest border-b border-[#111] pb-2">Maps</a>
                 <a href="#victims" class="block text-sm text-archive-muted hover:text-white uppercase tracking-widest border-b border-[#111] pb-2">Victims</a>
                 <a href="#quotes" class="block text-sm text-archive-muted hover:text-white uppercase tracking-widest border-b border-[#111] pb-2">Resources</a>
-                <a href="https://echoesofgaza.org/collab" class="block text-sm text-archive-red hover:text-white uppercase tracking-widest font-bold pt-2">Submit Evidence</a>
+                <a href="/collab" class="block text-sm text-archive-red hover:text-white uppercase tracking-widest font-bold pt-2">Submit Evidence</a>
             </div>
         </div>
     </header>
@@ -241,32 +243,15 @@
         <!-- Hero Section -->
         <header class="text-center mb-24">
             
-            <!-- Archive Alert -->
-            <div class="inline-flex items-center mx-auto mb-10 border-l-2 border-archive-red pl-4 py-1 text-left">
-                <div class="flex flex-col">
-                    <span class="text-[10px] tracking-widest text-archive-red uppercase font-bold mb-1">New Release</span>
-                    <span class="text-sm text-archive-muted italic font-serif">Episode 01 is now available for streaming.</span>
-                </div>
-            </div>
-
-            <h1 class="text-5xl md:text-6xl text-archive-text leading-tight mb-8 font-normal">
-                Echoes of Gaza <br> <span class="text-archive-muted italic">The Podcast</span>
-            </h1>
-            
-            <p class="text-lg text-archive-muted max-w-xl mx-auto mb-12 leading-relaxed font-light">
-                Conversations with activists, medical workers, and journalists on the ground. 
-                Amplifying the voices of those resisting erasure and demanding accountability.
-            </p>
-            
-        </header>
+            <h1>Podcast</h1><p>Conversations with activists, medical workers and journalists about their work in Gaza.</p></header>
 
         <div class="archive-divider"></div>
 
-        <!-- Latest Episode Section -->
+        <!-- Episode 1 Section -->
         <section id="latest" class="py-12">
             <div class="flex items-baseline justify-between mb-12">
-                <h2 class="text-2xl font-serif text-archive-text">Latest Episode</h2>
-                <span class="text-archive-meta text-xs uppercase tracking-widest">Ref: S01-E01</span>
+                <h2 class="text-2xl font-serif text-archive-text">Episode 1</h2>
+                <span class="text-archive-meta text-xs uppercase tracking-widest"></span>
             </div>
 
             <!-- Episode Container -->
@@ -398,7 +383,7 @@
         </div>
         <div class="max-w-7xl mx-auto px-6 lg:px-8 mt-20 border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center text-[10px] text-gray-700 uppercase tracking-wider">
             <p>© 2026 Echoes of Gaza. <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" class="underline hover:text-gray-500">CC BY-NC-SA 4.0</a>.</p>
-            <a href="https://echoesofgaza.org/admin.html" class="mt-4 md:mt-0 hover:text-gray-500 transition">Admin Portal</a>
+            <a href="/admin.html" class="mt-4 md:mt-0 hover:text-gray-500 transition">Admin Portal</a>
         </div>
     </footer>
 
@@ -437,6 +422,6 @@
             }, 2000);
         }
     </script>
-    <script src="./assets/site-shell.js?v=story-1" defer></script>
+    <script src="./assets/site-shell.js?v=brand-1" defer></script>
 </body>
 </html>

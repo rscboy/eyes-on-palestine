@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="/assets/favicon.png?v=20260803" type="image/png">
+
     <title>Events | Echoes of Gaza</title>
     <meta name="description" content="Public programming, speaker series, and events from Echoes of Gaza exploring the ethics of witnessing and Palestinian resistance.">
     <meta name="robots" content="index, follow">
@@ -157,14 +157,16 @@
         }
     </style>
     <link rel="stylesheet" href="./assets/site-shell.css?v=story-1">
+<link rel="icon" href="/assets/favicon.png">
+  <link rel="stylesheet" href="/assets/site-brand.css">
 </head>
-<body class="flex flex-col min-h-screen">
+<body data-page="events" class="flex flex-col min-h-screen">
 
     <!-- HEADER -->
     <header class="nav-glass fixed w-full top-0 z-50 flex items-center justify-center">
         <div class="max-w-7xl mx-auto px-6 lg:px-8 w-full">
             <div class="flex justify-between items-center h-full">
-                <a href="https://echoesofgaza.org" id="nav-logo" class="flex flex-col items-start opacity-90 hover:opacity-100 transition-opacity z-50 relative">
+                <a href="/" id="nav-logo" class="flex flex-col items-start opacity-90 hover:opacity-100 transition-opacity z-50 relative">
                     <span class="text-xs font-serif text-white tracking-[0.25em] uppercase">Echoes of Gaza</span>
                 </a>
 
@@ -194,7 +196,7 @@
                     <a href="#victims" class="nav-link">Victims</a>
                     <a href="#resources" class="nav-link">Resources</a>
 
-                    <a href="https://echoesofgaza.org/collab" class="btn-primary px-6 py-3 text-[0.65rem] uppercase tracking-[0.15em] hidden md:block border border-transparent hover:border-red-900">
+                    <a href="/collab" class="btn-primary px-6 py-3 text-[0.65rem] uppercase tracking-[0.15em] hidden md:block border border-transparent hover:border-red-900">
                         Submit Evidence
                     </a>
                 </nav>
@@ -257,7 +259,7 @@
 
                 <!-- CTA BOTTOM -->
                 <div class="mt-auto px-8 py-10 border-t border-white/10 bg-white/5">
-                    <a href="https://echoesofgaza.org/collab" class="flex items-center justify-between text-white group">
+                    <a href="/collab" class="flex items-center justify-between text-white group">
                         <span class="font-medium uppercase tracking-[0.15em] text-sm group-hover:text-red-500 transition-colors">Submit Evidence</span>
                         <svg class="w-5 h-5 text-gray-500 group-hover:text-red-500 group-hover:translate-x-1 transition-all" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="square" stroke-linejoin="miter" stroke-width="1.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
@@ -272,12 +274,10 @@
         <!-- HERO SECTION (Anchored as Narrative) -->
         <section id="narrative" class="py-32 bg-[#0a0a0a] text-center border-b border-white/5 scroll-mt-24">
             <div class="container mx-auto px-6">
-                <span class="meta-label block mb-6 text-gray-500">Vol. 01 — Public Programming</span>
-                <h1 class="text-5xl md:text-7xl hero-text mb-8 leading-tight">
-                    Speaker Series <span class="text-gray-600 font-light">&</span> Events
-                </h1>
+
+                <h1>Speaker series &amp; events</h1>
                 <p class="text-gray-400 max-w-2xl mx-auto text-xl prose-editorial font-light italic">
-                    Conversations on history, law, and lived experience. We gather to listen, reflect, and turn empathy into concrete action.
+                    Talks on Palestinian history, law and lived experience.
                 </p>
             </div>
         </section>
@@ -289,7 +289,7 @@
                 <!-- SECTION HEADER -->
                 <div class="flex items-center gap-4 mb-16">
                     <span class="h-[1px] w-8 bg-green-900"></span>
-                    <h2 class="text-3xl text-gray-200">Latest</h2>
+                    <h2 class="text-3xl text-gray-200">Past events</h2>
                 </div>
 
                 <!-- FEATURED EVENT -->
@@ -379,7 +379,7 @@
                         </p>
 
                         <div class="bg-[#111] p-8 border border-gray-800 mb-8">
-                            <span class="meta-label block mb-6 text-gray-500">Key Themes</span>
+
                             <ul class="space-y-4 text-gray-400 font-serif text-sm leading-relaxed">
                                 <li class="flex items-baseline gap-4">
                                     <span class="text-xs text-gray-600">01</span>
@@ -513,7 +513,7 @@
         </div>
         <div class="max-w-7xl mx-auto px-6 lg:px-8 mt-24 border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center text-[0.6rem] text-gray-700 uppercase tracking-widest font-sans">
             <p>© 2026 Echoes of Gaza. <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" class="hover:text-gray-500">CC BY-NC-SA 4.0</a>.</p>
-            <a href="https://echoesofgaza.org/admin.html" class="mt-4 md:mt-0 hover:text-gray-500 transition">Admin Portal</a>
+            <a href="/admin.html" class="mt-4 md:mt-0 hover:text-gray-500 transition">Admin Portal</a>
         </div>
     </footer>
 
@@ -552,6 +552,6 @@
             }
         });
     </script>
-    <script src="./assets/site-shell.js?v=story-1" defer></script>
+    <script src="./assets/site-shell.js?v=brand-1" defer></script>
 </body>
 </html>
