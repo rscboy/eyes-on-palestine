@@ -18,7 +18,7 @@ body {
     radial-gradient(circle at 78% 5%, rgba(139, 0, 0, 0.11), transparent 29rem),
     #050505;
   color: var(--about-paper);
-  font-family: Inter, system-ui, sans-serif;
+  font-family: Public Sans, sans-serif;
 }
 
 .about-main {
@@ -57,7 +57,7 @@ body {
 .about-hero h1 {
   max-width: 42rem;
   margin: 0.6rem 0 1rem;
-  font-family: "DM Serif Display", Georgia, serif;
+  font-family: "Literata", serif;
   font-size: clamp(2.5rem, 5.4vw, 4.6rem);
   font-weight: 400;
   letter-spacing: -0.03em;
@@ -67,7 +67,7 @@ body {
 .about-hero-lead {
   max-width: 40rem;
   color: #c0b8ad;
-  font-family: "Playfair Display", Georgia, serif;
+  font-family: "Literata", serif;
   font-size: clamp(1rem, 1.7vw, 1.15rem);
   line-height: 1.6;
 }
@@ -124,7 +124,7 @@ body {
 .about-features h2,
 .about-faq h2 {
   margin: 0;
-  font-family: "DM Serif Display", Georgia, serif;
+  font-family: "Literata", serif;
   font-size: clamp(1.9rem, 3.6vw, 2.9rem);
   font-weight: 400;
   line-height: 1.08;
@@ -137,7 +137,7 @@ body {
 .about-copy p {
   margin: 0 0 1rem;
   color: #aaa298;
-  font-family: "Playfair Display", Georgia, serif;
+  font-family: "Literata", serif;
   font-size: 0.98rem;
   line-height: 1.7;
 }
@@ -166,7 +166,7 @@ body {
 
 .about-principle h3 {
   margin: 1rem 0 0.6rem;
-  font-family: "Playfair Display", Georgia, serif;
+  font-family: "Literata", serif;
   font-size: 1.15rem;
 }
 
@@ -217,7 +217,7 @@ body {
 
 .about-feature h3 {
   margin: 0;
-  font-family: "Playfair Display", Georgia, serif;
+  font-family: "Literata", serif;
   font-size: 1rem;
 }
 
@@ -258,7 +258,7 @@ body {
   gap: 1.5rem;
   color: #d8d1c7;
   cursor: pointer;
-  font-family: "Playfair Display", Georgia, serif;
+  font-family: "Literata", serif;
   font-size: 1rem;
   list-style: none;
 }
@@ -270,7 +270,7 @@ body {
 .about-faq summary::after {
   content: "+";
   color: var(--about-gold);
-  font-family: Inter, sans-serif;
+  font-family: Public Sans, sans-serif;
   font-size: 1rem;
   font-weight: 400;
 }
@@ -298,7 +298,7 @@ body {
   max-width: 43rem;
   margin: 0;
   color: #aaa298;
-  font-family: "Playfair Display", Georgia, serif;
+  font-family: "Literata", serif;
   font-size: 1.1rem;
   line-height: 1.75;
 }

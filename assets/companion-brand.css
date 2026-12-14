@@ -1,13 +1,13 @@
 /* Print, slides and staff tools keep their own navigation and reading surfaces. */
 
 body>header h1,body>nav h1,#root nav h1,.topbar .brand,.topbar .brand-copy {
-  font: normal 23px/1.1 Georgia,serif !important;
-  text-transform: none !important;
-  letter-spacing: -.035em !important;
+  font: normal 15px/1.2 Literata,serif !important;
+  text-transform: uppercase !important;
+  letter-spacing: .14em !important;
 }
 
 .brand-copy small,body>nav h1+p,#root nav h1+p {
-  font: 13px/1.4 Arial,sans-serif !important;
+  font: 13px/1.4 Public Sans,sans-serif !important;
   letter-spacing: 0 !important;
   text-transform: none !important;
 }
@@ -17,7 +17,7 @@ body>header h1,body>nav h1,#root nav h1,.topbar .brand,.topbar .brand-copy {
 }
 
 [data-layout=social_dashboard] .eyebrow {
-  font: 14px Arial !important;
+  font: 14px Public Sans !important;
   text-transform: none !important;
   letter-spacing: 0 !important;
 }
@@ -48,7 +48,7 @@ body[data-layout$=calendar]>nav .space-x-4>div {
 #root .uppercase {
   letter-spacing: 0;
   text-transform: none;
-  font: 14px Arial,sans-serif;
+  font: 14px Public Sans,sans-serif;
 }
 
 #root nav button {
@@ -56,11 +56,11 @@ body[data-layout$=calendar]>nav .space-x-4>div {
 }
 
 #root article h3 {
-  font: 23px/1.18 Georgia;
+  font: 23px/1.18 Literata;
 }
 
 #root article p {
-  font: 15px/1.5 Arial;
+  font: 15px/1.5 Public Sans;
   color: #ccc;
 }
 

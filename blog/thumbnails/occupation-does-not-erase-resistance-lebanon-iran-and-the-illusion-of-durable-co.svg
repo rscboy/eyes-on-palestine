@@ -14,13 +14,13 @@
       <circle cx="158" cy="154" r="78"/>
     </clipPath>
     <style>
-      .brand { font: 700 21px Arial, sans-serif; letter-spacing: 8px; fill: #b91c1c; }
-      .kicker { font: 700 16px Arial, sans-serif; letter-spacing: 5px; fill: #b4b4b4; }
-      .author { font: 700 28px Arial, sans-serif; fill: #f4f4f5; }
-      .role { font: 400 19px Arial, sans-serif; fill: #8c8c94; }
-      .title { font: 700 52px Georgia, serif; fill: #f7f7f7; }
-      .subtitle { font: 400 22px Arial, sans-serif; fill: #9b9ba3; }
-      .initial { font: 700 72px Georgia, serif; fill: #f4f4f5; }
+      .brand { font: 700 21px Public Sans, sans-serif; letter-spacing: 8px; fill: #b91c1c; }
+      .kicker { font: 700 16px Public Sans, sans-serif; letter-spacing: 5px; fill: #b4b4b4; }
+      .author { font: 700 28px Public Sans, sans-serif; fill: #f4f4f5; }
+      .role { font: 400 19px Public Sans, sans-serif; fill: #8c8c94; }
+      .title { font: 700 52px Literata, serif; fill: #f7f7f7; }
+      .subtitle { font: 400 22px Public Sans, sans-serif; fill: #9b9ba3; }
+      .initial { font: 700 72px Literata, serif; fill: #f4f4f5; }
     </style>
   </defs>
   <rect width="1200" height="630" fill="url(#bg)"/>

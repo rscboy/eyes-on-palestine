@@ -2034,13 +2034,13 @@ function buildBlogPostThumbnailSvg_(post) {
       <circle cx="158" cy="154" r="78"/>
     </clipPath>
     <style>
-      .brand { font: 700 21px Arial, sans-serif; letter-spacing: 8px; fill: #b91c1c; }
-      .kicker { font: 700 16px Arial, sans-serif; letter-spacing: 5px; fill: #b4b4b4; }
-      .author { font: 700 28px Arial, sans-serif; fill: #f4f4f5; }
-      .role { font: 400 19px Arial, sans-serif; fill: #8c8c94; }
-      .title { font: 700 52px Georgia, serif; fill: #f7f7f7; }
-      .subtitle { font: 400 22px Arial, sans-serif; fill: #9b9ba3; }
-      .initial { font: 700 72px Georgia, serif; fill: #f4f4f5; }
+      .brand { font: 700 21px Public Sans, sans-serif; letter-spacing: 8px; fill: #b91c1c; }
+      .kicker { font: 700 16px Public Sans, sans-serif; letter-spacing: 5px; fill: #b4b4b4; }
+      .author { font: 700 28px Public Sans, sans-serif; fill: #f4f4f5; }
+      .role { font: 400 19px Public Sans, sans-serif; fill: #8c8c94; }
+      .title { font: 700 52px Literata, serif; fill: #f7f7f7; }
+      .subtitle { font: 400 22px Public Sans, sans-serif; fill: #9b9ba3; }
+      .initial { font: 700 72px Literata, serif; fill: #f4f4f5; }
     </style>
   </defs>
   <rect width="1200" height="630" fill="url(#bg)"/>
@@ -2177,7 +2177,7 @@ function updateGithubBlogPostPage_(post) {
   <meta name="twitter:url" content="${canonicalUrl}">
   <meta name="twitter:image" content="${escapeHtml_(image)}">
   <script type="application/ld+json">${jsonLd}</script>
-  <style>body{margin:0;background:#101010;color:#eee9e3;font:17px/1.7 Georgia,serif}header,main{max-width:760px;margin:auto;padding:20px}a{color:#e7bdae}h1{line-height:1.15}article img,article video{max-width:100%;height:auto}</style>
+  <style>body{margin:0;background:#101010;color:#eee9e3;font:17px/1.7 Literata,serif}header,main{max-width:760px;margin:auto;padding:20px}a{color:#e7bdae}h1{line-height:1.15}article img,article video{max-width:100%;height:auto}</style>
 </head>
 <body>
   <header><a href="/">Echoes of Gaza</a> / <a href="/blog">Voices</a></header>

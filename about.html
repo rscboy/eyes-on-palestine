@@ -12,14 +12,12 @@
   <title>About | Echoes of Gaza</title>
   <link rel="canonical" href="https://echoesofgaza.org/about">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./assets/site-tokens.css?v=design-1">
-  <link rel="stylesheet" href="./assets/site-shell.css?v=story-1">
-  <link rel="stylesheet" href="./assets/about.css?v=2">
+  <link rel="stylesheet" href="./assets/site-tokens.css?v=type-1">
+  <link rel="stylesheet" href="./assets/site-shell.css?v=type-1">
+  <link rel="stylesheet" href="./assets/about.css?v=type-1">
 <link rel="icon" href="/assets/favicon.png">
-  <link rel="stylesheet" href="/assets/site-brand.css">
+  <link rel="stylesheet" href="/assets/site-brand.css?v=type-1">
+  <link rel="stylesheet" href="/assets/fonts/type.css">
 </head>
 <body data-page="about">
   <main class="about-main">
@@ -174,7 +172,9 @@
           <div class="about-copy">
             <p>Preservation is stronger when it is distributed. In July 2026 the Israel&nbsp;Exposed collective released <strong>The Genocide Archive</strong> fully open source — 94,000+ documented records of alleged war crimes across Gaza and the West Bank (2023–2026), gathered from field journalists and source channels. The curated media is an 864&nbsp;GB signed release, part of ~2.4&nbsp;TB preserved by torrent and mirrored on Distributed Denial of Secrets so it cannot be quietly taken down.</p>
             <p>Echoes of Gaza cites and credits that archive as an independent evidentiary collection. Where our records draw on their material, attribution belongs to Israel&nbsp;Exposed and the journalists who captured it. The site itself is now open source (MIT), and every release they publish is cryptographically signed — verify it before you trust it.</p>
-            <p><a href="https://archivegenocide.com/" target="_blank" rel="noopener noreferrer">Browse the Genocide Archive →</a> &nbsp;·&nbsp; <a href="https://archivegenocide.com/download.html" target="_blank" rel="noopener noreferrer">Download &amp; mirror</a> &nbsp;·&nbsp; <a href="https://github.com/interplains/archive-genocide-website-mirror" target="_blank" rel="noopener noreferrer">Open-source code</a></p>
+            <p class="archive-actions"><a class="archive-button is-primary" href="https://archivegenocide.com/" target="_blank" rel="noopener noreferrer">Browse the Genocide Archive</a>
+              <a class="archive-button" href="https://archivegenocide.com/download.html" target="_blank" rel="noopener noreferrer">Download &amp; mirror</a>
+              <a class="archive-button" href="https://github.com/interplains/archive-genocide-website-mirror" target="_blank" rel="noopener noreferrer">Open-source code</a></p>
           </div>
         </div>
       </div>
@@ -183,7 +183,7 @@
     <section class="about-section">
       <div class="about-shell about-cta">
         <p>The archive remains a living project. Explore the record, follow the sources, and help preserve evidence that should not be allowed to disappear.</p>
-        <a href="./#articles">Enter the archive</a>
+        <a class="archive-button is-primary" href="./#articles">Enter the archive</a>
       </div>
     </section>
   </main>

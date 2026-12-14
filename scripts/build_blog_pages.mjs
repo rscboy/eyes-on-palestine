@@ -45,7 +45,7 @@ for (const post of posts) {
 <meta property="og:type" content="article"><meta property="og:title" content="${headline}"><meta property="og:description" content="${description}">
 <meta property="og:url" content="${canonical}">${image ? `<meta property="og:image" content="${escape(image)}">` : ""}
 <script type="application/ld+json">${JSON.stringify(schema).replace(/</g, "\\u003c")}</script>`;
-  const articleBody = `<a href="/blog" class="blog-breadcrumb">← Back to Voices</a>
+  const articleBody = `<a href="/blog" class="blog-breadcrumb">Back to Voices</a>
 <article><h1>${headline}</h1><p class="summary">${description}</p><p class="byline">By ${escape(author(post))} · <time datetime="${escape(post.date || post.publishedAt || "")}">${escape(post.date || post.publishedAt || "")}</time></p>
 ${cleanContent(post.content)}</article><p class="more"><a href="/blog?post=${post.slug}" rel="nofollow">View responses and join the discussion</a> · <a href="/blog">More voices and testimonies</a></p>`;
   const html = blogTemplate

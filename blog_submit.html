@@ -17,9 +17,6 @@
   <meta name="twitter:description" content="Submit a personal essay, testimony, or reflection for review by the Echoes of Gaza editorial team.">
   <meta name="twitter:image" content="https://i.postimg.cc/x1fDcLY5/Eo-G-Divide-Social-Media-Thumbail.png">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://unpkg.com/@phosphor-icons/web"></script>
   <script>
@@ -35,8 +32,8 @@
             "hover-bg": "#1A1A1A"
           },
           fontFamily: {
-            serif: ['"Playfair Display"', "serif"],
-            sans: ['"Inter"', "sans-serif"]
+            serif: ['"Literata"', "serif"],
+            sans: ['"Public Sans"', "sans-serif"]
           }
         }
       }
@@ -46,7 +43,7 @@
     body {
       background: #0B0B0B;
       color: #EDEDED;
-      font-family: "Inter", sans-serif;
+      font-family: "Public Sans", sans-serif;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -104,7 +101,7 @@
     .published-preview-body figcaption {
       margin-top: 0.5rem;
       color: #7A7A7A;
-      font-family: "Inter", sans-serif;
+      font-family: "Public Sans", sans-serif;
       font-size: 0.72rem;
       line-height: 1.5;
     }
@@ -198,9 +195,11 @@
 
   </style>
 <link rel="icon" href="/assets/favicon.png">
-  <link rel="stylesheet" href="/assets/site-shell.css">
+  <link rel="stylesheet" href="/assets/site-shell.css?v=type-1">
   <script defer src="/assets/site-shell.js?v=brand-1"></script>
-  <link rel="stylesheet" href="/assets/site-brand.css">
+  <link rel="stylesheet" href="/assets/site-brand.css?v=type-1">
+  <link rel="stylesheet" href="/assets/fonts/type.css">
+  <script src="/assets/fonts/tailwind.js"></script>
 </head>
 <body data-page="blog_submit">
 
@@ -215,7 +214,6 @@
           </p>
         </div>
         <a href="./blog.html" class="inline-flex items-center gap-2 border border-border-gray px-4 py-2.5 text-[10px] font-bold uppercase tracking-[0.18em] text-off-white hover:border-deep-red hover:bg-hover-bg transition">
-          <i class="ph ph-arrow-left"></i>
           Back to Voices
         </a>
       </div>

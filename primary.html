@@ -5,11 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Primary Sources | Echoes of Gaza</title>
     
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
-
 <meta name="robots" content="index, follow">
     <meta name="description" content="Direct, unedited primary-source evidence documenting the genocide and ethnic cleansing of the Palestinian people.">
     <link rel="canonical" href="https://echoesofgaza.org/primary">
@@ -39,9 +34,9 @@
                         'border-dim': '#262626' // Subtle borders
                     },
                     fontFamily: {
-                        'heading': ['"Playfair Display"', 'serif'],
-                        'body': ['"Lora"', 'serif'],
-                        'ui': ['"Inter"', 'sans-serif'],
+                        'heading': ['"Literata"', 'serif'],
+                        'body': ['"Literata"', 'serif'],
+                        'ui': ['"Public Sans"', 'sans-serif'],
                     }
                 }
             }
@@ -83,7 +78,7 @@
         }
         
         .nav-link {
-            font-family: 'Inter', sans-serif;
+            font-family: 'Public Sans', sans-serif;
             font-size: 0.75rem; /* text-xs */
             font-weight: 500;
             letter-spacing: 0.05em;
@@ -106,9 +101,11 @@
             background-color: #601414;
         }
     </style>
-    <link rel="stylesheet" href="./assets/site-shell.css?v=story-1">
+    <link rel="stylesheet" href="./assets/site-shell.css?v=type-1">
 <link rel="icon" href="/assets/favicon.png">
-  <link rel="stylesheet" href="/assets/site-brand.css">
+  <link rel="stylesheet" href="/assets/site-brand.css?v=type-1">
+  <link rel="stylesheet" href="/assets/fonts/type.css">
+  <script src="/assets/fonts/tailwind.js"></script>
 </head>
 <body data-page="primary" class="bg-void text-bone min-h-screen font-body selection:bg-blood selection:text-white antialiased">
 
@@ -205,12 +202,12 @@
             <a href="#eog-sources" class="group border border-border-dim hover:border-neutral-500 bg-charcoal/40 px-5 py-4 transition-colors">
 
                 <span class="font-heading text-lg text-white block group-hover:text-white">Echoes of Gaza — Curated Sources</span>
-                <span class="font-ui text-[11px] text-ash">Individually reviewed &amp; approved records ↓</span>
+                <span class="font-ui text-[11px] text-ash">Individually reviewed &amp; approved records</span>
             </a>
             <a href="#genocide-archive" class="group border border-border-dim hover:border-neutral-500 bg-charcoal/40 px-5 py-4 transition-colors">
 
                 <span class="font-heading text-lg text-white block group-hover:text-white">The Genocide Archive — Israel&nbsp;Exposed</span>
-                <span class="font-ui text-[11px] text-ash">94,000+ primary-source clips &amp; photos ↓</span>
+                <span class="font-ui text-[11px] text-ash">94,000+ primary-source clips &amp; photos</span>
             </a>
         </nav>
 
@@ -292,9 +289,9 @@
                     .eog-tile{position:relative;aspect-ratio:1;overflow:hidden;background:#0d0d0d;border:1px solid #262626;cursor:pointer}
                     .eog-tile .eog-frame{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none;background:#0d0d0d}
                     .eog-tile img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;background:#0d0d0d}
-                    .eog-tile .eog-badge{position:absolute;top:6px;left:6px;font:600 9px/1 Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:rgba(0,0,0,.72);color:#e5e5e5;padding:4px 6px;pointer-events:none}
-                    .eog-tile .eog-cap{position:absolute;left:0;right:0;bottom:0;padding:22px 8px 8px;background:linear-gradient(to top,rgba(0,0,0,.9),transparent);color:#fff;font:500 11px/1.3 Inter,sans-serif;pointer-events:none;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-                    .eog-tile .eog-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;color:#9a9a9a;font:500 11px/1.4 Inter,sans-serif}
+                    .eog-tile .eog-badge{position:absolute;top:6px;left:6px;font:600 9px/1 Public Sans,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:rgba(0,0,0,.72);color:#e5e5e5;padding:4px 6px;pointer-events:none}
+                    .eog-tile .eog-cap{position:absolute;left:0;right:0;bottom:0;padding:22px 8px 8px;background:linear-gradient(to top,rgba(0,0,0,.9),transparent);color:#fff;font:500 11px/1.3 Public Sans,sans-serif;pointer-events:none;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+                    .eog-tile .eog-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:12px;color:#9a9a9a;font:500 11px/1.4 Public Sans,sans-serif}
                 </style>
                 <div id="recordsList">
                     <!-- Record tiles injected here -->
@@ -358,8 +355,8 @@
                 #witness-archive .ga-tile img{width:100%;height:100%;object-fit:cover;transition:filter .35s ease,transform .5s ease;background:#0d0d0d}
                 #witness-archive .ga-tile.ga-blurred img{filter:blur(24px) brightness(.55)}
                 #witness-archive .ga-tile:hover img{transform:scale(1.04)}
-                #witness-archive .ga-badge{position:absolute;top:6px;left:6px;font:600 9px/1 Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:rgba(0,0,0,.72);color:#e5e5e5;padding:4px 6px;pointer-events:none}
-                #witness-archive .ga-dur{position:absolute;bottom:6px;right:6px;font:500 10px/1 Inter,sans-serif;background:rgba(0,0,0,.78);color:#fff;padding:3px 5px;pointer-events:none}
+                #witness-archive .ga-badge{position:absolute;top:6px;left:6px;font:600 9px/1 Public Sans,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:rgba(0,0,0,.72);color:#e5e5e5;padding:4px 6px;pointer-events:none}
+                #witness-archive .ga-dur{position:absolute;bottom:6px;right:6px;font:500 10px/1 Public Sans,sans-serif;background:rgba(0,0,0,.78);color:#fff;padding:3px 5px;pointer-events:none}
                 #witness-archive .ga-stage{position:relative;min-height:220px}
                 #ga-gate{position:absolute;inset:0;z-index:20;background:rgba(7,6,6,.975);display:flex;align-items:center;justify-content:center;padding:1.5rem}
                 #ga-lightbox{position:fixed;inset:0;z-index:120;background:rgba(0,0,0,.95);display:none;flex-direction:column;align-items:center;justify-content:center;padding:clamp(.5rem,3vw,2rem)}
@@ -545,14 +542,14 @@
                 node = document.createElement('img'); node.src = gaMediaUrl(e); node.alt = desc(e) || 'Archive photo';
             }
             const links = [];
-            if (e.post_url) links.push('<a href="' + esc(e.post_url) + '" target="_blank" rel="noopener noreferrer" class="underline decoration-blood/60 underline-offset-4 hover:text-white">View original post</a>');
-            links.push('<a href="https://archivegenocide.com/" target="_blank" rel="noopener noreferrer" class="underline decoration-blood/60 underline-offset-4 hover:text-white">Full archive at archivegenocide.com</a>');
+            if (e.post_url) links.push('<a href="' + esc(e.post_url) + '" target="_blank" rel="noopener noreferrer" class="archive-button">View original post</a>');
+            links.push('<a href="https://archivegenocide.com/" target="_blank" rel="noopener noreferrer" class="archive-button">Full archive at archivegenocide.com</a>');
             const meta =
                 (desc(e) ? '<p class="text-sm text-bone leading-relaxed mb-3" dir="auto">' + esc(desc(e)) + '</p>' : '') +
                 '<p class="font-ui text-[11px] uppercase tracking-widest text-neutral-500 mb-3">' +
                     'Source: ' + esc(e.source_archive || 'Israel Exposed') +
                     (fmtDate(e.timestamp) ? ' · ' + fmtDate(e.timestamp) : '') + '</p>' +
-                '<p class="font-ui text-xs text-ash">' + links.join(' &nbsp;·&nbsp; ') + '</p>';
+                '<p class="archive-actions">' + links.join('') + '</p>';
             showLightbox(node, meta);
         }
         function closeLightbox() {
@@ -571,7 +568,7 @@
                 loadRestBtn.classList.toggle('hidden', GA_LOCAL);
             } catch (err) {
                 statusEl.innerHTML = 'The archive is temporarily unreachable. ' +
-                    '<a href="https://archivegenocide.com/" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">Browse it directly →</a>';
+                    '<a href="https://archivegenocide.com/" target="_blank" rel="noopener noreferrer" class="archive-button">Browse it directly</a>';
             }
         }
 
@@ -806,7 +803,7 @@
                 const meta =
                     `<p class="font-heading text-lg text-white mb-1">${escapeHtml(title)}</p>` +
                     `<p class="font-ui text-[11px] uppercase tracking-widest text-neutral-500 mb-3">${escapeHtml(tag)}${date ? ' · ' + escapeHtml(date) : ''}${data.source ? ' · ' + escapeHtml(data.source) : ''}</p>` +
-                    `<p class="font-ui text-xs text-ash"><a href="${escapeHtml(previewUrl)}" target="_blank" rel="noopener noreferrer" class="underline decoration-blood/60 underline-offset-4 hover:text-white">Open record in Drive ↗</a></p>`;
+                    `<p class="font-ui text-xs text-ash"><a href="${escapeHtml(previewUrl)}" target="_blank" rel="noopener noreferrer" class="archive-button">Open record in Drive</a></p>`;
                 if (window.eogArchiveLightbox) window.eogArchiveLightbox(frame, meta);
                 else window.open(previewUrl, '_blank', 'noopener');
             });

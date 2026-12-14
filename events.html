@@ -24,15 +24,6 @@
     <script src="https://cdn.tailwindcss.com"></script>
     
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <!-- Inter for UI/Metadata -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <!-- Bodoni Moda for Display/Logo -->
-    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;500&display=swap" rel="stylesheet">
-    <!-- Lora for Body Copy (Editorial/Archival) -->
-    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-    
     <style>
         /* --- CORE BRANDING CSS --- */
         :root {
@@ -45,7 +36,7 @@
         }
 
         body {
-            font-family: 'Lora', serif;
+            font-family: 'Literata', serif;
             background-color: var(--bg-dark);
             color: var(--pal-white);
             line-height: 1.8; /* Generous line spacing */
@@ -54,14 +45,14 @@
 
         /* Typography Overrides */
         h1, h2, h3, h4, h5, h6 {
-            font-family: 'Bodoni Moda', serif;
+            font-family: 'Literata', serif;
             font-weight: 400; /* Lighter weights for elegance */
             letter-spacing: -0.02em;
         }
 
         /* Metadata Style (Archival Labels) */
         .meta-label {
-            font-family: 'Inter', sans-serif;
+            font-family: 'Public Sans', sans-serif;
             text-transform: uppercase;
             letter-spacing: 0.15em;
             font-size: 0.7rem;
@@ -97,7 +88,7 @@
             border: 1px solid #333; 
             color: #999; 
             background: transparent;
-            font-family: 'Inter', sans-serif;
+            font-family: 'Public Sans', sans-serif;
             text-transform: uppercase;
             letter-spacing: 0.1em;
             font-size: 0.65rem;
@@ -116,7 +107,7 @@
         }
 
         .nav-link {
-            font-family: 'Inter', sans-serif;
+            font-family: 'Public Sans', sans-serif;
             font-size: 0.7rem;
             text-transform: uppercase;
             letter-spacing: 0.15em;
@@ -126,7 +117,7 @@
         .nav-link:hover { color: #fff; }
 
         .btn-primary {
-            font-family: 'Inter', sans-serif;
+            font-family: 'Public Sans', sans-serif;
             background-color: #8B0000; /* Deep archival red */
             color: white;
             transition: all 0.4s ease;
@@ -138,7 +129,7 @@
         
         /* New Logo Style */
         .brand-logo {
-            font-family: 'Bodoni Moda', serif;
+            font-family: 'Literata', serif;
             text-transform: uppercase;
             letter-spacing: 0.2em;
             color: white;
@@ -156,9 +147,11 @@
             scroll-margin-top: 6rem;
         }
     </style>
-    <link rel="stylesheet" href="./assets/site-shell.css?v=story-1">
+    <link rel="stylesheet" href="./assets/site-shell.css?v=type-1">
 <link rel="icon" href="/assets/favicon.png">
-  <link rel="stylesheet" href="/assets/site-brand.css">
+  <link rel="stylesheet" href="/assets/site-brand.css?v=type-1">
+  <link rel="stylesheet" href="/assets/fonts/type.css">
+  <script src="/assets/fonts/tailwind.js"></script>
 </head>
 <body data-page="events" class="flex flex-col min-h-screen">
 
@@ -213,7 +206,7 @@
         </div>
 
         <!-- MOBILE MENU OVERLAY (Forensic Style) -->
-        <div id="mobile-menu" class="fixed inset-0 top-[80px] bg-[#050505] z-40 hidden flex-col border-t border-white/10 transition-all duration-300 font-[Inter] overflow-y-auto">
+        <div id="mobile-menu" class="fixed inset-0 top-[80px] bg-[#050505] z-40 hidden flex-col border-t border-white/10 transition-all duration-300 font-sans overflow-y-auto">
             <nav class="flex flex-col flex-grow">
                 
                 <!-- SECTION: ARCHIVE -->
@@ -414,10 +407,10 @@
                             </p>
                             
                             <div class="flex flex-wrap gap-4">
-                                <a href="https://open.spotify.com/playlist/5dYAs4w3haBn6KaokRO89Y" target="_blank" class="meta-label text-green-700 hover:text-green-500 transition-colors border-b border-transparent hover:border-green-500 pb-0.5">
+                                <a href="https://open.spotify.com/playlist/5dYAs4w3haBn6KaokRO89Y" target="_blank" class="archive-button is-primary">
                                     Spotify Playlist
                                 </a>
-                                <a href="https://youtu.be/xcnmoVhJk-Y?si=viFSHaEqizXv179M" target="_blank" class="meta-label text-gray-500 hover:text-white transition-colors border-b border-transparent hover:border-white pb-0.5">
+                                <a href="https://youtu.be/xcnmoVhJk-Y?si=viFSHaEqizXv179M" target="_blank" class="archive-button">
                                     YouTube Archive
                                 </a>
                             </div>

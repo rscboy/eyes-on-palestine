@@ -41,10 +41,7 @@
     <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
     <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <!-- Font Links -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
     <style>
         /* Define new color variables */
         :root {
@@ -58,7 +55,7 @@
 
         /* Global Styles */
         body {
-            font-family: 'Inter', sans-serif;
+            font-family: 'Public Sans', sans-serif;
             background-color: var(--pal-black);
             color: #e5e5e5;
             top: 0 !important;
@@ -67,7 +64,7 @@
         }
 
         .font-serif {
-            font-family: 'Playfair Display', serif;
+            font-family: 'Literata', serif;
         }
 
         /* Hide Google Translate Top Bar */
@@ -76,7 +73,7 @@
 
         /* Custom Styling for Google Translate Widget */
         #google_translate_element { display: inline-block; }
-        .goog-te-gadget { font-family: 'Inter', sans-serif !important; font-size: 0 !important; color: transparent !important; }
+        .goog-te-gadget { font-family: 'Public Sans', sans-serif !important; font-size: 0 !important; color: transparent !important; }
         .goog-te-gadget-simple {
             background-color: rgba(255, 255, 255, 0.05) !important;
             border: 1px solid rgba(255, 255, 255, 0.1) !important;
@@ -322,9 +319,12 @@
         .scrollbar-hide::-webkit-scrollbar { display: none; }
         .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
     </style>
-    <link rel="stylesheet" href="./assets/site-shell.css?v=story-1">
+    <link rel="stylesheet" href="./assets/site-shell.css?v=type-1">
 <link rel="icon" href="/assets/favicon.png">
-  <link rel="stylesheet" href="/assets/site-brand.css">
+  <link rel="stylesheet" href="/assets/site-brand.css?v=type-1">
+  <script src="/assets/hero.js" defer></script>
+  <link rel="stylesheet" href="/assets/fonts/type.css">
+  <script src="/assets/fonts/tailwind.js"></script>
 </head>
 
 <body data-page="indexLITE" class="antialiased selection:bg-red-900 selection:text-white">
@@ -425,14 +425,20 @@
     <main>
         <section id="top" class="opening">
             <div class="cover">
+                <video class="cover-video" src="/assets/archive-hero.mp4" poster="/assets/archive-frame.jpg"
+                       muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
+                <button class="cover-playback" type="button" hidden aria-label="Play background video"></button>
                 <div class="measure">
                     <h1>Genocide<br>Archive</h1>
                     <p>Reporting, testimony and visual evidence of crimes against Palestinian civilians since October&nbsp;7,&nbsp;2023.</p>
-                    <div class="entries"><a href="#articles" id="explore-archive-btn">Browse articles <span>↓</span></a><a href="/primary">Primary sources <span>→</span></a></div>
+                    <div class="entries">
+                        <button type="button" class="archive-button is-primary" id="explore-archive-btn" onclick="location.hash = 'articles'">Browse articles</button>
+                        <button type="button" class="archive-button" onclick="location.assign('/primary')">Primary sources</button>
+                    </div>
                 </div>
             </div>
             <div class="measure" id="figures">
-                <a href="/#figures">View figures and definitions in the full archive →</a>
+                <a class="archive-button" href="/#figures">View figures and definitions in the full archive</a>
             </div>
         </section>
 
@@ -1435,6 +1441,7 @@ document.addEventListener('DOMContentLoaded', loadArticles);
             if (!canvas) return;
             const ctx = canvas.getContext('2d');
             if (window.myCasualtyChart) window.myCasualtyChart.destroy();
+            Chart.defaults.font.family = 'Public Sans, sans-serif';
             window.myCasualtyChart = new Chart(ctx, {
                 type: 'line',
                 data: {
@@ -1472,8 +1479,8 @@ document.addEventListener('DOMContentLoaded', loadArticles);
                     },
                     plugins: { legend: { display: false } },
                     scales: {
-                        x: { grid: { color: 'rgba(255, 255, 255, 0.05)' }, ticks: { color: '#666', font: { family: 'Inter', size: 10 } } },
-                        y: { grid: { color: 'rgba(255, 255, 255, 0.05)' }, ticks: { color: '#666', font: { family: 'Inter', size: 10 } } }
+                        x: { grid: { color: 'rgba(255, 255, 255, 0.05)' }, ticks: { color: '#666', font: { family: 'Public Sans', size: 10 } } },
+                        y: { grid: { color: 'rgba(255, 255, 255, 0.05)' }, ticks: { color: '#666', font: { family: 'Public Sans', size: 10 } } }
                     }
                 }
             });
@@ -1853,7 +1860,7 @@ document.addEventListener('DOMContentLoaded', loadArticles);
                 ctx.fillRect(0, 0, size, size);
 
                 // Logo
-                ctx.font = '700 40px "Playfair Display", serif';
+                ctx.font = '700 40px "Literata", serif';
                 ctx.fillStyle = '#FFFFFF';
                 ctx.textAlign = 'left';
                 ctx.fillText('ECHOES OF GAZA', 100, 100);
@@ -1867,20 +1874,20 @@ document.addEventListener('DOMContentLoaded', loadArticles);
                 ctx.fillRect(textStartX, currentY, 15, 400);
 
                 const actualTextX = textStartX + 40;
-                ctx.font = '700 30px "Inter", sans-serif';
+                ctx.font = '700 30px "Public Sans", sans-serif';
                 ctx.fillText(date.toUpperCase() + ' / ARCHIVE', actualTextX, currentY + 30);
                 
                 currentY += 120;
-                ctx.font = '700 80px "Playfair Display", serif';
+                ctx.font = '700 80px "Literata", serif';
                 ctx.fillStyle = '#FFFFFF';
                 currentY = wrapText(ctx, title, actualTextX, currentY, maxW - 40, 100);
 
                 currentY += 40;
-                ctx.font = '400 45px "Inter", sans-serif';
+                ctx.font = '400 45px "Public Sans", sans-serif';
                 ctx.fillStyle = '#ccc';
                 wrapText(ctx, description, actualTextX, currentY, maxW - 40, 70);
 
-                ctx.font = '500 25px "Inter", sans-serif';
+                ctx.font = '500 25px "Public Sans", sans-serif';
                 ctx.fillStyle = 'rgba(255,255,255,0.4)';
                 ctx.textAlign = 'right';
                 ctx.fillText('ECHOESOFGAZA.ORG', size - 100, size - 80);

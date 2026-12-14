@@ -1,7 +1,7 @@
 .site-shell-header,
 .site-shell-footer {
   box-sizing: border-box;
-  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: Public Sans, sans-serif;
 }
 
 .site-shell-header *,
@@ -38,7 +38,7 @@ body.site-shell-pad {
 
 .site-shell-logo {
   color: #fff;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: Literata, serif;
   font-size: 12px;
   letter-spacing: 0.2em;
   text-transform: uppercase;
@@ -315,7 +315,7 @@ body.site-shell-pad {
 }
 
 /* The brand in the menu header is an <a>, so the large nav-link rule below
-   (24px Georgia uppercase) would otherwise swallow it and force a wrap.
+   (24px Literata uppercase) would otherwise swallow it and force a wrap.
    Keep it a compact logo matching the main header. */
 .site-shell-mobile-top .site-shell-logo {
   min-height: 0;
@@ -335,7 +335,7 @@ body.site-shell-pad {
   display: flex;
   align-items: center;
   font-size: 24px;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: Literata, serif;
 }
 
 /* Divider separating the navigation links from the Submit Evidence CTA. */
@@ -349,7 +349,7 @@ body.site-shell-pad {
   width: 100%;
   margin-top: 4px;
   justify-content: center;
-  font-family: Inter, system-ui, sans-serif;
+  font-family: Public Sans, sans-serif;
   font-size: 13px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -553,7 +553,7 @@ body.site-shell-pad {
   background: rgba(8, 8, 8, 0.98);
   box-shadow: 0 24px 70px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(255, 255, 255, 0.025) inset;
   color: #e8e3dc;
-  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: Public Sans, sans-serif;
   opacity: 0;
   padding: 22px 22px 18px;
   transform: translateY(18px);
@@ -639,7 +639,7 @@ body.site-shell-pad {
 .story-welcome-title {
   margin: 10px 0 19px;
   color: #f2eee8;
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: Literata, serif;
   font-size: clamp(20px, 2.2vw, 26px);
   font-weight: 400;
   letter-spacing: -0.015em;

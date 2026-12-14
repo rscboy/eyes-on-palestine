@@ -183,7 +183,7 @@
 
     context.textAlign = "left";
     context.fillStyle = "#ffffff";
-    context.font = '700 40px "Playfair Display", Georgia, serif';
+    context.font = '700 40px "Literata", serif';
     context.fillText("ECHOES OF GAZA", 100, 110);
 
     const startX = 100;
@@ -194,21 +194,21 @@
     context.fillRect(startX, currentY, 14, 430);
 
     context.fillStyle = "#c9a84c";
-    context.font = '700 30px Inter, Arial, sans-serif';
+    context.font = '700 30px Public Sans, sans-serif';
     context.fillText(`${(dateInput.value || "").toUpperCase()} / ARCHIVE`, textX, currentY + 30);
 
     currentY += 120;
     context.fillStyle = "#ffffff";
-    context.font = '700 80px "Playfair Display", Georgia, serif';
+    context.font = '700 80px "Literata", serif';
     currentY = wrapText(titleInput.value, textX, currentY, maxWidth, 98, 5);
 
     currentY += 25;
     context.fillStyle = "#c8c2b8";
-    context.font = "400 42px Inter, Arial, sans-serif";
+    context.font = "400 42px Public Sans, sans-serif";
     wrapText(summaryInput.value, textX, currentY, maxWidth, 65, 6);
 
     context.fillStyle = "rgba(255,255,255,0.45)";
-    context.font = "600 25px Inter, Arial, sans-serif";
+    context.font = "600 25px Public Sans, sans-serif";
     context.textAlign = "right";
     context.fillText("ECHOESOFGAZA.ORG", size - 100, size - 80);
   }

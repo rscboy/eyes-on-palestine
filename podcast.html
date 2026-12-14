@@ -27,9 +27,6 @@
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
 
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-
     <script>
         tailwind.config = {
             theme: {
@@ -45,8 +42,8 @@
                         'archive-meta': '#777777',
                     },
                     fontFamily: {
-                        sans: ['Lato', 'sans-serif'],
-                        serif: ['Playfair Display', 'serif'],
+                        sans: ['Public Sans', 'sans-serif'],
+                        serif: ['Literata', 'serif'],
                     },
                     letterSpacing: {
                         'widest-archive': '0.15em',
@@ -63,11 +60,11 @@
         body {
             background-color: #050505;
             color: #EAEAEA;
-            font-family: 'Lato', sans-serif;
+            font-family: 'Public Sans', sans-serif;
             font-weight: 300;
         }
         h1, h2, h3, h4, h5, h6 {
-            font-family: 'Playfair Display', serif;
+            font-family: 'Literata', serif;
         }
         /* Custom scrollbar */
         ::-webkit-scrollbar {
@@ -111,7 +108,7 @@
         }
         
         .nav-link {
-            font-family: 'Lato', sans-serif;
+            font-family: 'Public Sans', sans-serif;
             font-size: 0.75rem; /* text-xs */
             text-transform: uppercase;
             letter-spacing: 0.15em; /* tracking-widest */
@@ -148,9 +145,11 @@
             transform: translateY(0);
         }
     </style>
-    <link rel="stylesheet" href="./assets/site-shell.css?v=story-1">
+    <link rel="stylesheet" href="./assets/site-shell.css?v=type-1">
 <link rel="icon" href="/assets/favicon.png">
-  <link rel="stylesheet" href="/assets/site-brand.css">
+  <link rel="stylesheet" href="/assets/site-brand.css?v=type-1">
+  <link rel="stylesheet" href="/assets/fonts/type.css">
+  <script src="/assets/fonts/tailwind.js"></script>
 </head>
 <body data-page="podcast" class="antialiased min-h-screen flex flex-col items-center">
 
@@ -288,12 +287,11 @@
                         </p>
                         
                         <div class="flex flex-wrap gap-4 pt-6 border-t border-[#222]">
-                             <a href="https://www.youtube.com/watch?v=adv5DnuI9dU" target="_blank" class="flex items-center gap-3 text-sm text-archive-text hover:text-archive-red transition-colors duration-200">
+                             <a href="https://www.youtube.com/watch?v=adv5DnuI9dU" target="_blank" class="archive-button is-primary">
                                 <i data-lucide="play" class="w-4 h-4"></i>
                                 <span class="uppercase tracking-widest text-xs">Watch Episode</span>
                             </a>
-                            <span class="text-[#333]">|</span>
-                            <button class="flex items-center gap-3 text-sm text-archive-meta hover:text-archive-text transition-colors duration-200" onclick="copyLink('https://www.youtube.com/watch?v=adv5DnuI9dU')">
+                            <button class="archive-button" onclick="copyLink('https://www.youtube.com/watch?v=adv5DnuI9dU')">
                                 <i data-lucide="share-2" class="w-4 h-4"></i>
                                 <span class="uppercase tracking-widest text-xs">Share Episode</span>
                             </button>
@@ -389,7 +387,7 @@
 
     <!-- Scripts -->
     <script>
-        lucide.createIcons();
+        window.lucide?.createIcons();
 
         // Mobile Menu Logic
         const mobileMenuBtn = document.getElementById('mobile-menu-button');
