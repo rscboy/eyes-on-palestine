@@ -5,6 +5,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const grid = document.getElementById('article-grid');
   const adaptActions = () => {
     grid.querySelectorAll('.article-actions').forEach(actions => {
+      const image = actions.closest('.archive-article-card').firstElementChild;
       const existing = actions.querySelector('.mobile-article-more');
       if (phone.matches && !existing) {
         const secondary = [...actions.children].slice(1);
@@ -17,8 +18,9 @@ document.addEventListener('DOMContentLoaded', () => {
         panel.className = 'mobile-article-more-panel';
         panel.append(...secondary);
         more.append(summary, panel);
-        actions.append(more);
+        actions.append(more, image.querySelector('.article-save-overlay'));
       } else if (!phone.matches && existing) {
+        image.prepend(actions.querySelector('.article-save-overlay'));
         actions.append(...existing.querySelector('.mobile-article-more-panel').children);
         existing.remove();
       }
